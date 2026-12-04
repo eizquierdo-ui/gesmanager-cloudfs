@@ -1512,6 +1512,33 @@
         "_nanoseconds": 724000000
       }
     },
+    "ekoBp2eTji3r7mmN9vMd": {
+      "nombre_cliente": "Alimentos Gourmet",
+      "nombre_razonsocial": "Alimentos Gourmet, S.A.",
+      "nit_cliente": "840034-2",
+      "direccion_cliente": "Km.35 Santa Lucia Milpas Altas, Sacatepéquez   ",
+      "email_cliente": "mlacan@alimentosgourmet.com",
+      "telefono_cliente": "+502 3015 3699",
+      "contacto": "Mildred Lacán",
+      "telefono_contacto": "+502 3015 3699",
+      "email_contacto": "mlacan@alimentosgourmet.com",
+      "estado": "activo",
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_estado": {
+        "_seconds": 1796160874,
+        "_nanoseconds": 761000000
+      },
+      "fecha_creacion": {
+        "_seconds": 1796160874,
+        "_nanoseconds": 761000000
+      },
+      "fecha_ultima_modificacion": {
+        "_seconds": 1796160874,
+        "_nanoseconds": 761000000
+      }
+    },
     "fCsrxHbtE7YbtpwbAMqQ": {
       "nombre_cliente": "Avymsa",
       "nombre_razonsocial": "ADITIVOS VITAMINAS Y MEDICAMENTOS, SOCIEDAD ANONIMA",
@@ -2192,7 +2219,7 @@
     "F1bVL9YITjtNm3H4rKsS": {
       "correlativo_cotizaciones": {
         "anio": 2026,
-        "ultimo_numero": 139
+        "ultimo_numero": 141
       }
     }
   },
@@ -2289,6 +2316,99 @@
         "_seconds": 1782174023,
         "_nanoseconds": 279000000
       }
+    },
+    "2DM7NE1SvDhsQlVGD1OS": {
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "cliente_id": "9aZ95t4mMY7K6Yhxls66",
+      "usuario_id": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_emision": {
+        "_seconds": 1796348233,
+        "_nanoseconds": 553000000
+      },
+      "dias_vigencia": 8,
+      "estado": "borrador",
+      "fecha_estado": {
+        "_seconds": 1796348554,
+        "_nanoseconds": 594000000
+      },
+      "cliente_snapshot": {
+        "nombre_cliente": "Marcela López Galvez",
+        "direccion_cliente": "Ciudad de Guatemala",
+        "nit_cliente": "000000",
+        "email_cliente": "hola@marchlpzg.com",
+        "telefono_cliente": "+502 5017 0269",
+        "contacto_principal": {
+          "nombre": "",
+          "telefono": ""
+        }
+      },
+      "financiero_snapshot": {
+        "tipocambio_id": "Qz6LK7kDkoEdOHiw6D1p",
+        "moneda_base_id": "DZcypXh2KQ4BtaietTgN",
+        "simbolo_moneda_base": "Q.",
+        "moneda_destino_id": "gdTGjaaUwZE9Bzr6LPzD",
+        "simbolo_moneda_destino": "$.",
+        "tasa_compra": 7.8,
+        "tasa_venta": 7.8,
+        "fecha_tipocambio": {
+          "_seconds": 1793858400,
+          "_nanoseconds": 0
+        },
+        "incluye_iva": true
+      },
+      "totales": {
+        "total_costo_base": 6500,
+        "total_cotizacion_base": 15730,
+        "total_cotizacion_final": 15730,
+        "total_descuento_aplicado": 0,
+        "total_tasa_feeglobal_aplicada": 58.6777,
+        "tasa_iva_aplicada": 0.12,
+        "monto_iva_total": 1685.36,
+        "sub_total_sin_iva": 14044.64,
+        "sub_total_base_tp": 0,
+        "tasa_tp_aplicada": 0.005,
+        "monto_tp_total": 0,
+        "isr_calculado": {
+          "monto_tramo_1": 702.23,
+          "monto_tramo_2": 0,
+          "monto_isr_total": 702.23
+        }
+      },
+      "forma_pago": "Cheques a nombre de VOICE, S.A.\nDeposito a Cta. Monetaria en Q. No. 7500030916 del Banco BI a nombre de VOICE, S.A.\n50% de anticipo al dar por aceptada esta cotización y 50% al finalizar.",
+      "terminos_y_condiciones": "Los precios ya incluyen el IVA.\nIncluye Timbre de Prensa.\nLa presente cotización tiene una vigencia de 8 días.\nCualquier servicio solicitado que no esté descrito en la cotización se cobrará extra.\nTipo de cambio es de $ 1.00 por Q. 7.8000",
+      "items": [
+        {
+          "categoria_id": "IripfEKdyEDM1nA3GQqy",
+          "servicio_id": "CKq1us6Ww4ohcHFC77sl",
+          "cantidad": 2,
+          "nombre_servicio": "Taller Public Speaking ",
+          "detalle_queincluyeservicio": "Taller de vocería de 2 horas con los siguientes temas: ▪ Fundamentos de la comunicación efectiva ▪ Manejo de la voz.entonación y ritmo ▪ Lenguaje corporal y comunicación no verbal ▪ Técnicas de presentación personal ▪ Manejo de los nervios y seguridad al hablar en público ▪ Construcción y estructura de discursos políticos ▪ Técnicas de improvisación ▪ Ejercicios prácticos de oratoria y retroalimentación. ",
+          "itp_servicio": false,
+          "costo_total_linea": 6500,
+          "precio_venta_base_linea": 7865,
+          "precio_venta_final_linea": 7865,
+          "tasa_descuento_aplicada": 0,
+          "iva_tasa_linea": 0.12,
+          "tp_tasa_linea": 0.005,
+          "total_descuento_aplicado_linea": 0,
+          "total_linea": 15730,
+          "sub_total_sin_iva_linea": 14044.64,
+          "iva_total_linea": 1685.36,
+          "sub_total_base_tp_linea": 0,
+          "tp_total_linea": 0
+        }
+      ],
+      "fecha_ultima_modificacion": {
+        "_seconds": 1796348554,
+        "_nanoseconds": 594000000
+      },
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "numero_cotizacion": "2026-00141",
+      "fecha_creacion": {
+        "_seconds": 1796348555,
+        "_nanoseconds": 481000000
+      },
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2"
     },
     "3hwNM8RlhW6xxwXRrYAS": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
@@ -12011,6 +12131,99 @@
         "_seconds": 1791227318,
         "_nanoseconds": 43000000
       }
+    },
+    "wOSJ6uZj7Kpa9dJjONPw": {
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "cliente_id": "JFVZSGppW6VfCG7m9pKY",
+      "usuario_id": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
+      "dias_vigencia": 8,
+      "estado": "borrador",
+      "cliente_snapshot": {
+        "nombre_cliente": "Vistage",
+        "direccion_cliente": "Ciudad",
+        "nit_cliente": "120457954",
+        "email_cliente": "julian.castro@vistage.cr",
+        "telefono_cliente": ".",
+        "contacto_principal": {
+          "nombre": "Julian Castro",
+          "telefono": "."
+        }
+      },
+      "financiero_snapshot": {
+        "tipocambio_id": "wcqsCXByF5MhyagqiP3O",
+        "moneda_base_id": "DZcypXh2KQ4BtaietTgN",
+        "simbolo_moneda_base": "Q.",
+        "moneda_destino_id": "gdTGjaaUwZE9Bzr6LPzD",
+        "simbolo_moneda_destino": "$.",
+        "tasa_compra": 7.8,
+        "tasa_venta": 7.8,
+        "fecha_tipocambio": {
+          "_seconds": 1784181600,
+          "_nanoseconds": 0
+        },
+        "incluye_iva": true
+      },
+      "totales": {
+        "total_costo_base": 0,
+        "total_cotizacion_base": 174.03,
+        "total_cotizacion_final": 800,
+        "total_descuento_aplicado": -625.97,
+        "total_tasa_feeglobal_aplicada": 100,
+        "tasa_iva_aplicada": 0.12,
+        "monto_iva_total": 85.71,
+        "sub_total_sin_iva": 714.29,
+        "sub_total_base_tp": 0,
+        "tasa_tp_aplicada": 0.005,
+        "monto_tp_total": 0,
+        "isr_calculado": {
+          "monto_tramo_1": 35.71,
+          "monto_tramo_2": 0,
+          "monto_isr_total": 35.71
+        }
+      },
+      "forma_pago": "Cheques a nombre de VOICE, S.A.\nDeposito a Cta. Monetaria en Q. No. 7500030916 del Banco BI a nombre de VOICE, S.A.\n50% de anticipo al dar por aceptada esta cotización y 50% al finalizar.",
+      "terminos_y_condiciones": "Los precios ya incluyen el IVA.\nIncluye Timbre de Prensa.\nLa presente cotización tiene una vigencia de 8 días.\nCualquier servicio solicitado que no esté descrito en la cotización se cobrará extra.\nTipo de cambio es de $ 1.00 por Q. 7.8000",
+      "usuario_ultima_modificacion": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
+      "numero_cotizacion": "2026-00140",
+      "fecha_creacion": {
+        "_seconds": 1796254840,
+        "_nanoseconds": 708000000
+      },
+      "usuario_creo": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
+      "fecha_estado": {
+        "_seconds": 1796404892,
+        "_nanoseconds": 282000000
+      },
+      "fecha_emision": {
+        "_seconds": 1796427376,
+        "_nanoseconds": 693000000
+      },
+      "fecha_ultima_modificacion": {
+        "_seconds": 1796404892,
+        "_nanoseconds": 282000000
+      },
+      "items": [
+        {
+          "sub_total_base_tp_linea": 0,
+          "sub_total_sin_iva_linea": 714.29,
+          "total_linea": 800,
+          "costo_total_linea": 0,
+          "itp_servicio": false,
+          "iva_total_linea": 85.71,
+          "cantidad": 1,
+          "detalle_queincluyeservicio": "Apoyo en cotización del espacio (venue)",
+          "precio_venta_final_linea": 800,
+          "tp_total_linea": 0,
+          "total_descuento_aplicado_linea": -625.9701,
+          "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
+          "tasa_descuento_aplicada": -359.6909,
+          "tp_tasa_linea": 0.005,
+          "nombre_servicio": "",
+          "servicio_id": "S4Azmns84utWxVXhVoXJ",
+          "iva_tasa_linea": 0.12,
+          "precio_venta_base_linea": 174.03
+        }
+      ]
     },
     "wrJ5TMY8jUpRJbx3mRRb": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
@@ -23429,8 +23642,8 @@
         "_nanoseconds": 0
       },
       "fecha_ultima_actualizacion": {
-        "_seconds": 1795801200,
-        "_nanoseconds": 316000000
+        "_seconds": 1796404797,
+        "_nanoseconds": 448000000
       }
     },
     "JaTGZdLPkqVbVFIs2wySGsnjwH52": {
@@ -23591,8 +23804,8 @@
         "_nanoseconds": 0
       },
       "fecha_ultima_actualizacion": {
-        "_seconds": 1795562288,
-        "_nanoseconds": 355000000
+        "_seconds": 1796348090,
+        "_nanoseconds": 796000000
       }
     }
   },
