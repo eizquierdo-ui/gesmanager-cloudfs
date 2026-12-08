@@ -1188,6 +1188,33 @@
         "_nanoseconds": 68000000
       }
     },
+    "Ugt4Lk25Ie65EoiLrZ1z": {
+      "nombre_cliente": "Carlos Vides",
+      "nombre_razonsocial": "",
+      "nit_cliente": "108183637",
+      "direccion_cliente": "Ciudad de Guatemala",
+      "email_cliente": "mguerra@besocialmkt.com",
+      "telefono_cliente": "+502 3995 3878",
+      "contacto": "Carlos Vides",
+      "telefono_contacto": "+502 3995 3878",
+      "email_contacto": "cvides@besocialmkt.com",
+      "estado": "activo",
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_estado": {
+        "_seconds": 1796698139,
+        "_nanoseconds": 211000000
+      },
+      "fecha_creacion": {
+        "_seconds": 1796698139,
+        "_nanoseconds": 211000000
+      },
+      "fecha_ultima_modificacion": {
+        "_seconds": 1796698139,
+        "_nanoseconds": 211000000
+      }
+    },
     "UrBwTj4hJuOLigejZCUr": {
       "nombre_cliente": "Alvaro del Cid",
       "nombre_razonsocial": "CORPORACION ALTERNATIVA",
@@ -1510,6 +1537,33 @@
       "fecha_ultima_modificacion": {
         "_seconds": 1793374892,
         "_nanoseconds": 724000000
+      }
+    },
+    "ekoBp2eTji3r7mmN9vMd": {
+      "nombre_cliente": "Alimentos Gourmet",
+      "nombre_razonsocial": "Alimentos Gourmet, S.A.",
+      "nit_cliente": "840034-2",
+      "direccion_cliente": "Km.35 Santa Lucia Milpas Altas, Sacatepéquez   ",
+      "email_cliente": "mlacan@alimentosgourmet.com",
+      "telefono_cliente": "+502 3015 3699",
+      "contacto": "Mildred Lacán",
+      "telefono_contacto": "+502 3015 3699",
+      "email_contacto": "mlacan@alimentosgourmet.com",
+      "estado": "activo",
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_estado": {
+        "_seconds": 1796160874,
+        "_nanoseconds": 761000000
+      },
+      "fecha_creacion": {
+        "_seconds": 1796160874,
+        "_nanoseconds": 761000000
+      },
+      "fecha_ultima_modificacion": {
+        "_seconds": 1796160874,
+        "_nanoseconds": 761000000
       }
     },
     "fCsrxHbtE7YbtpwbAMqQ": {
@@ -2052,6 +2106,33 @@
         "_nanoseconds": 941000000
       }
     },
+    "wXZPnSERaVR95VOns3IV": {
+      "nombre_cliente": "Automaq Guatemala",
+      "nombre_razonsocial": "",
+      "nit_cliente": "8318486-4",
+      "direccion_cliente": "Ciudad de Guatemala",
+      "email_cliente": "Crodas@grupoautocom.com",
+      "telefono_cliente": "+502 4140 4543",
+      "contacto": "Claudia Rodas",
+      "telefono_contacto": "+502 4140 4543",
+      "email_contacto": "Crodas@grupoautocom.com",
+      "estado": "activo",
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_estado": {
+        "_seconds": 1796685333,
+        "_nanoseconds": 705000000
+      },
+      "fecha_creacion": {
+        "_seconds": 1796685333,
+        "_nanoseconds": 705000000
+      },
+      "fecha_ultima_modificacion": {
+        "_seconds": 1796685333,
+        "_nanoseconds": 705000000
+      }
+    },
     "wY4NPPtJJQacMNqerKZA": {
       "nombre_cliente": "Edvin Rubén Matías Canahui",
       "nombre_razonsocial": "",
@@ -2192,7 +2273,7 @@
     "F1bVL9YITjtNm3H4rKsS": {
       "correlativo_cotizaciones": {
         "anio": 2026,
-        "ultimo_numero": 136
+        "ultimo_numero": 145
       }
     }
   },
@@ -2289,6 +2370,99 @@
         "_seconds": 1782174023,
         "_nanoseconds": 279000000
       }
+    },
+    "2DM7NE1SvDhsQlVGD1OS": {
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "cliente_id": "9aZ95t4mMY7K6Yhxls66",
+      "usuario_id": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_emision": {
+        "_seconds": 1796348233,
+        "_nanoseconds": 553000000
+      },
+      "dias_vigencia": 8,
+      "estado": "borrador",
+      "fecha_estado": {
+        "_seconds": 1796348554,
+        "_nanoseconds": 594000000
+      },
+      "cliente_snapshot": {
+        "nombre_cliente": "Marcela López Galvez",
+        "direccion_cliente": "Ciudad de Guatemala",
+        "nit_cliente": "000000",
+        "email_cliente": "hola@marchlpzg.com",
+        "telefono_cliente": "+502 5017 0269",
+        "contacto_principal": {
+          "nombre": "",
+          "telefono": ""
+        }
+      },
+      "financiero_snapshot": {
+        "tipocambio_id": "Qz6LK7kDkoEdOHiw6D1p",
+        "moneda_base_id": "DZcypXh2KQ4BtaietTgN",
+        "simbolo_moneda_base": "Q.",
+        "moneda_destino_id": "gdTGjaaUwZE9Bzr6LPzD",
+        "simbolo_moneda_destino": "$.",
+        "tasa_compra": 7.8,
+        "tasa_venta": 7.8,
+        "fecha_tipocambio": {
+          "_seconds": 1793858400,
+          "_nanoseconds": 0
+        },
+        "incluye_iva": true
+      },
+      "totales": {
+        "total_costo_base": 6500,
+        "total_cotizacion_base": 15730,
+        "total_cotizacion_final": 15730,
+        "total_descuento_aplicado": 0,
+        "total_tasa_feeglobal_aplicada": 58.6777,
+        "tasa_iva_aplicada": 0.12,
+        "monto_iva_total": 1685.36,
+        "sub_total_sin_iva": 14044.64,
+        "sub_total_base_tp": 0,
+        "tasa_tp_aplicada": 0.005,
+        "monto_tp_total": 0,
+        "isr_calculado": {
+          "monto_tramo_1": 702.23,
+          "monto_tramo_2": 0,
+          "monto_isr_total": 702.23
+        }
+      },
+      "forma_pago": "Cheques a nombre de VOICE, S.A.\nDeposito a Cta. Monetaria en Q. No. 7500030916 del Banco BI a nombre de VOICE, S.A.\n50% de anticipo al dar por aceptada esta cotización y 50% al finalizar.",
+      "terminos_y_condiciones": "Los precios ya incluyen el IVA.\nIncluye Timbre de Prensa.\nLa presente cotización tiene una vigencia de 8 días.\nCualquier servicio solicitado que no esté descrito en la cotización se cobrará extra.\nTipo de cambio es de $ 1.00 por Q. 7.8000",
+      "items": [
+        {
+          "categoria_id": "IripfEKdyEDM1nA3GQqy",
+          "servicio_id": "CKq1us6Ww4ohcHFC77sl",
+          "cantidad": 2,
+          "nombre_servicio": "Taller Public Speaking ",
+          "detalle_queincluyeservicio": "Taller de vocería de 2 horas con los siguientes temas: ▪ Fundamentos de la comunicación efectiva ▪ Manejo de la voz.entonación y ritmo ▪ Lenguaje corporal y comunicación no verbal ▪ Técnicas de presentación personal ▪ Manejo de los nervios y seguridad al hablar en público ▪ Construcción y estructura de discursos políticos ▪ Técnicas de improvisación ▪ Ejercicios prácticos de oratoria y retroalimentación. ",
+          "itp_servicio": false,
+          "costo_total_linea": 6500,
+          "precio_venta_base_linea": 7865,
+          "precio_venta_final_linea": 7865,
+          "tasa_descuento_aplicada": 0,
+          "iva_tasa_linea": 0.12,
+          "tp_tasa_linea": 0.005,
+          "total_descuento_aplicado_linea": 0,
+          "total_linea": 15730,
+          "sub_total_sin_iva_linea": 14044.64,
+          "iva_total_linea": 1685.36,
+          "sub_total_base_tp_linea": 0,
+          "tp_total_linea": 0
+        }
+      ],
+      "fecha_ultima_modificacion": {
+        "_seconds": 1796348554,
+        "_nanoseconds": 594000000
+      },
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "numero_cotizacion": "2026-00141",
+      "fecha_creacion": {
+        "_seconds": 1796348555,
+        "_nanoseconds": 481000000
+      },
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2"
     },
     "3hwNM8RlhW6xxwXRrYAS": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
@@ -3011,6 +3185,99 @@
         "_seconds": 1791248663,
         "_nanoseconds": 54000000
       }
+    },
+    "7ZgnNaI8ThjHBhk5ISCg": {
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "cliente_id": "Ugt4Lk25Ie65EoiLrZ1z",
+      "usuario_id": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_emision": {
+        "_seconds": 1796698143,
+        "_nanoseconds": 513000000
+      },
+      "dias_vigencia": 8,
+      "estado": "borrador",
+      "fecha_estado": {
+        "_seconds": 1796698247,
+        "_nanoseconds": 621000000
+      },
+      "cliente_snapshot": {
+        "nombre_cliente": "Carlos Vides",
+        "direccion_cliente": "Ciudad de Guatemala",
+        "nit_cliente": "108183637",
+        "email_cliente": "mguerra@besocialmkt.com",
+        "telefono_cliente": "+502 3995 3878",
+        "contacto_principal": {
+          "nombre": "Carlos Vides",
+          "telefono": "+502 3995 3878"
+        }
+      },
+      "financiero_snapshot": {
+        "tipocambio_id": "Qz6LK7kDkoEdOHiw6D1p",
+        "moneda_base_id": "DZcypXh2KQ4BtaietTgN",
+        "simbolo_moneda_base": "Q.",
+        "moneda_destino_id": "gdTGjaaUwZE9Bzr6LPzD",
+        "simbolo_moneda_destino": "$.",
+        "tasa_compra": 7.8,
+        "tasa_venta": 7.8,
+        "fecha_tipocambio": {
+          "_seconds": 1793858400,
+          "_nanoseconds": 0
+        },
+        "incluye_iva": true
+      },
+      "totales": {
+        "total_costo_base": 5000,
+        "total_cotizacion_base": 7756.41,
+        "total_cotizacion_final": 8000,
+        "total_descuento_aplicado": -243.59,
+        "total_tasa_feeglobal_aplicada": 37.5,
+        "tasa_iva_aplicada": 0.12,
+        "monto_iva_total": 853.33,
+        "sub_total_sin_iva": 7111.11,
+        "sub_total_base_tp": 7111.11,
+        "tasa_tp_aplicada": 0.005,
+        "monto_tp_total": 35.56,
+        "isr_calculado": {
+          "monto_tramo_1": 355.56,
+          "monto_tramo_2": 0,
+          "monto_isr_total": 355.56
+        }
+      },
+      "forma_pago": "Cheques a nombre de VOICE, S.A.\nDeposito a Cta. Monetaria en Q. No. 7500030916 del Banco BI a nombre de VOICE, S.A.\n50% de anticipo al dar por aceptada esta cotización y 50% al finalizar.",
+      "terminos_y_condiciones": "Los precios ya incluyen el IVA.\nIncluye Timbre de Prensa.\nLa presente cotización tiene una vigencia de 8 días.\nCualquier servicio solicitado que no esté descrito en la cotización se cobrará extra.\nTipo de cambio es de $ 1.00 por Q. 7.8000",
+      "items": [
+        {
+          "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
+          "servicio_id": "dhNzZmDozs8xYHPnNXtp",
+          "cantidad": 1,
+          "nombre_servicio": "Convocatoria a medios (entre agencias)",
+          "detalle_queincluyeservicio": "INCLUYE: ● Reunión de kick off con el cliente ● Selección de medios y periodistas ● Invitación a medios orgánicamente ● Elaboración de comunicado ● Atención a medios el día del evento (1 ejecutiva) ● Seguimiento a medios y solicitudes ● Monitoreo digital  ● Informe final",
+          "itp_servicio": true,
+          "costo_total_linea": 5000,
+          "precio_venta_base_linea": 7756.41,
+          "precio_venta_final_linea": 8000,
+          "tasa_descuento_aplicada": -3.1405,
+          "iva_tasa_linea": 0.12,
+          "tp_tasa_linea": 0.005,
+          "total_descuento_aplicado_linea": -243.5901,
+          "total_linea": 8000,
+          "sub_total_sin_iva_linea": 7111.11,
+          "iva_total_linea": 853.33,
+          "sub_total_base_tp_linea": 7111.11,
+          "tp_total_linea": 35.56
+        }
+      ],
+      "fecha_ultima_modificacion": {
+        "_seconds": 1796698247,
+        "_nanoseconds": 621000000
+      },
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "numero_cotizacion": "2026-00144",
+      "fecha_creacion": {
+        "_seconds": 1796698248,
+        "_nanoseconds": 496000000
+      },
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2"
     },
     "84nfw1rRdXPT6PPJCNdd": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
@@ -4013,114 +4280,114 @@
         "_nanoseconds": 858000000
       },
       "usuario_creo": "2buDMhyhWbcJvBq6fiPkcCa8lfv2",
-      "totales": {
-        "total_costo_base": 0,
-        "total_cotizacion_base": 60834,
-        "total_cotizacion_final": 60834,
-        "total_descuento_aplicado": 0,
-        "total_tasa_feeglobal_aplicada": 100,
-        "tasa_iva_aplicada": 0.12,
-        "monto_iva_total": 6488.96,
-        "sub_total_sin_iva": 54074.67,
-        "sub_total_base_tp": 54074.68,
-        "tasa_tp_aplicada": 0.005,
-        "monto_tp_total": 270.37,
-        "isr_calculado": {
-          "monto_tramo_1": 1500,
-          "monto_tramo_2": 1685.23,
-          "monto_isr_total": 3185.23
-        }
-      },
       "fecha_estado": {
-        "_seconds": 1795048145,
-        "_nanoseconds": 744000000
+        "_seconds": 1795552980,
+        "_nanoseconds": 807000000
       },
       "fecha_ultima_modificacion": {
-        "_seconds": 1795048145,
-        "_nanoseconds": 744000000
+        "_seconds": 1795552980,
+        "_nanoseconds": 807000000
       },
       "items": [
         {
-          "tp_total_linea": 132.37,
-          "cantidad": 1,
-          "sub_total_sin_iva_linea": 26474.67,
+          "iva_total_linea": 2360.53,
           "tp_tasa_linea": 0.005,
+          "precio_venta_final_linea": 22130,
           "precio_venta_base_linea": 0,
-          "total_linea": 29784,
-          "nombre_servicio": "Influencer",
-          "iva_tasa_linea": 0.12,
-          "itp_servicio": true,
-          "tasa_descuento_aplicada": 0,
+          "total_linea": 22130,
+          "tp_total_linea": 98.36,
           "servicio_id": "Vb41kyzn8BU42jYtaf9q",
-          "precio_venta_final_linea": 29784,
-          "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
-          "sub_total_base_tp_linea": 26474.67,
-          "iva_total_linea": 3176.96,
+          "nombre_servicio": "Influencer",
+          "detalle_queincluyeservicio": "Paquete de Influencers: 1 reel + 3 stories (Laura Bojorquez. Sussan Hernández. Teffy Corner. Catherine Greg)",
           "total_descuento_aplicado_linea": 0,
-          "detalle_queincluyeservicio": "Paquete de Influencers: 1 reel + 3 stories (Laura Bojorquez. Chepito. Sussan Hernández. Teffy Corner. Catherine Greg)",
-          "costo_total_linea": 0
+          "cantidad": 1,
+          "sub_total_base_tp_linea": 19671.11,
+          "costo_total_linea": 0,
+          "iva_tasa_linea": 0.12,
+          "sub_total_sin_iva_linea": 19671.11,
+          "itp_servicio": true,
+          "tasa_descuento_aplicada": 0,
+          "categoria_id": "1nTQpUg8r8OYtpmNwjlV"
         },
         {
-          "tp_tasa_linea": 0.005,
+          "itp_servicio": true,
           "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
-          "detalle_queincluyeservicio": "Radio La Mega: Medio paquete mensual VV: 3 spots + 1 mención ",
           "tp_total_linea": 75.33,
-          "iva_tasa_linea": 0.12,
-          "nombre_servicio": "Medio de comunicación",
-          "tasa_descuento_aplicada": 0,
+          "cantidad": 1,
+          "precio_venta_base_linea": 0,
           "total_linea": 16950,
-          "sub_total_base_tp_linea": 15066.67,
-          "costo_total_linea": 0,
-          "cantidad": 1,
-          "total_descuento_aplicado_linea": 0,
-          "precio_venta_base_linea": 0,
           "servicio_id": "D7pMjJfyWvd3yQLMD6z1",
-          "itp_servicio": true,
           "iva_total_linea": 1808,
+          "costo_total_linea": 0,
+          "nombre_servicio": "Medio de comunicación",
+          "precio_venta_final_linea": 16950,
+          "sub_total_base_tp_linea": 15066.67,
+          "detalle_queincluyeservicio": "Radio La Mega: Medio paquete mensual VV: 3 spots + 1 mención ",
+          "total_descuento_aplicado_linea": 0,
+          "tasa_descuento_aplicada": 0,
           "sub_total_sin_iva_linea": 15066.67,
-          "precio_venta_final_linea": 16950
+          "tp_tasa_linea": 0.005,
+          "iva_tasa_linea": 0.12
         },
         {
-          "servicio_id": "D7pMjJfyWvd3yQLMD6z1",
-          "tp_total_linea": 33.33,
-          "iva_total_linea": 800,
-          "total_descuento_aplicado_linea": 0,
-          "sub_total_base_tp_linea": 6666.67,
-          "detalle_queincluyeservicio": "Soy 502: Nota digital + historia en FB e IG",
-          "iva_tasa_linea": 0.12,
-          "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
-          "precio_venta_final_linea": 7500,
-          "tasa_descuento_aplicada": 0,
-          "costo_total_linea": 0,
-          "nombre_servicio": "Medio de comunicación",
-          "precio_venta_base_linea": 0,
-          "itp_servicio": true,
           "tp_tasa_linea": 0.005,
+          "servicio_id": "D7pMjJfyWvd3yQLMD6z1",
           "total_linea": 7500,
+          "total_descuento_aplicado_linea": 0,
+          "precio_venta_final_linea": 7500,
+          "precio_venta_base_linea": 0,
+          "cantidad": 1,
+          "tp_total_linea": 33.33,
           "sub_total_sin_iva_linea": 6666.67,
-          "cantidad": 1
+          "iva_total_linea": 800,
+          "iva_tasa_linea": 0.12,
+          "costo_total_linea": 0,
+          "tasa_descuento_aplicada": 0,
+          "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
+          "itp_servicio": true,
+          "nombre_servicio": "Medio de comunicación",
+          "detalle_queincluyeservicio": "Soy 502: Nota digital + historia en FB e IG",
+          "sub_total_base_tp_linea": 6666.67
         },
         {
-          "servicio_id": "D7pMjJfyWvd3yQLMD6z1",
-          "sub_total_sin_iva_linea": 5866.67,
-          "costo_total_linea": 0,
-          "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
-          "detalle_queincluyeservicio": "Prensa Libre: Nota digital + historia en FB e IG",
-          "precio_venta_base_linea": 0,
-          "nombre_servicio": "Medio de comunicación",
-          "precio_venta_final_linea": 6600,
-          "sub_total_base_tp_linea": 5866.67,
-          "tasa_descuento_aplicada": 0,
-          "total_descuento_aplicado_linea": 0,
-          "itp_servicio": true,
           "tp_tasa_linea": 0.005,
-          "iva_tasa_linea": 0.12,
-          "tp_total_linea": 29.33,
+          "sub_total_sin_iva_linea": 5866.67,
+          "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
+          "itp_servicio": true,
+          "total_descuento_aplicado_linea": 0,
+          "servicio_id": "D7pMjJfyWvd3yQLMD6z1",
           "total_linea": 6600,
+          "tasa_descuento_aplicada": 0,
+          "tp_total_linea": 29.33,
+          "detalle_queincluyeservicio": "Prensa Libre: Nota digital + historia en FB e IG",
+          "sub_total_base_tp_linea": 5866.67,
+          "iva_tasa_linea": 0.12,
           "cantidad": 1,
-          "iva_total_linea": 704
+          "nombre_servicio": "Medio de comunicación",
+          "precio_venta_base_linea": 0,
+          "costo_total_linea": 0,
+          "iva_total_linea": 704,
+          "precio_venta_final_linea": 6600
         }
-      ]
+      ],
+      "totales": {
+        "total_costo_base": 0,
+        "total_cotizacion_base": 53180,
+        "total_cotizacion_final": 53180,
+        "total_descuento_aplicado": 0,
+        "total_tasa_feeglobal_aplicada": 100,
+        "tasa_iva_aplicada": 0.12,
+        "monto_iva_total": 5672.53,
+        "sub_total_sin_iva": 47271.11,
+        "sub_total_base_tp": 47271.12,
+        "tasa_tp_aplicada": 0.005,
+        "monto_tp_total": 236.36,
+        "isr_calculado": {
+          "monto_tramo_1": 1500,
+          "monto_tramo_2": 1208.98,
+          "monto_isr_total": 2708.98
+        }
+      }
     },
     "EeVcg8VToxI5nYxVEkMZ": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
@@ -4808,6 +5075,119 @@
         "_seconds": 1780329476,
         "_nanoseconds": 803000000
       }
+    },
+    "JMKTiZtiyJ3KNB4P98hZ": {
+      "financiero_snapshot": {
+        "simbolo_moneda_destino": "$.",
+        "moneda_base_id": "DZcypXh2KQ4BtaietTgN",
+        "tasa_compra": 7.8,
+        "simbolo_moneda_base": "Q.",
+        "tipocambio_id": "wcqsCXByF5MhyagqiP3O",
+        "tasa_venta": 7.8,
+        "incluye_iva": true,
+        "moneda_destino_id": "gdTGjaaUwZE9Bzr6LPzD",
+        "fecha_tipocambio": {
+          "_seconds": 1784181600,
+          "_nanoseconds": 0
+        }
+      },
+      "fecha_ultima_modificacion": {
+        "_seconds": 1795561316,
+        "_nanoseconds": 694000000
+      },
+      "items": [
+        {
+          "sub_total_base_tp_linea": 3733.33,
+          "itp_servicio": true,
+          "nombre_servicio": "Video Institucional (1 min)",
+          "iva_tasa_linea": 0.12,
+          "tp_total_linea": 18.67,
+          "sub_total_sin_iva_linea": 3733.33,
+          "precio_venta_base_linea": 5293.75,
+          "total_descuento_aplicado_linea": 1093.7523,
+          "detalle_queincluyeservicio": "INCLUYE : 1 video en formato horizontal de 1 ● Pre producción: • Reunión kick off con cliente • Guion institucional • Storyline visual ● Producción: • 3-4 horas de grabación en oficinas del cliente • 1 coordinador audiovisual • Iluminación • Equipo profesional de grabación: ( Sony FullFrame a7III, Sony APS-C a6000, Lentes: 50 mm f1.8 / 28-70 mm f3.5, 24-105 f 4.0, Estabilizador DJI Ronin, Micrófonos Hollyland Mark 2) ● Post producción: • Edición • Correción de color • Animación básica de intro/outro • Musicalización con creative commons • Entrega de video en 1080 full HD • 2 rondas de cambios. (Q500 por ronda extra de cambios).",
+          "total_linea": 4200,
+          "servicio_id": "wgPtQIKwlY4TXo9LkpAm",
+          "iva_total_linea": 448,
+          "cantidad": 1,
+          "costo_total_linea": 3500,
+          "tasa_descuento_aplicada": 20.6612,
+          "categoria_id": "YNih2li8lK8q6YT427IK",
+          "precio_venta_final_linea": 4200,
+          "tp_tasa_linea": 0.005
+        },
+        {
+          "detalle_queincluyeservicio": "Por persona: ● Gasolina ● Alimentación para 2 personas",
+          "nombre_servicio": "Viáticos Antigua Guatemala",
+          "sub_total_sin_iva_linea": 1399.55,
+          "total_descuento_aplicado_linea": 467.5006,
+          "precio_venta_final_linea": 1567.5,
+          "precio_venta_base_linea": 2035,
+          "cantidad": 1,
+          "tasa_descuento_aplicada": 22.973,
+          "iva_tasa_linea": 0.12,
+          "itp_servicio": false,
+          "tp_total_linea": 0,
+          "tp_tasa_linea": 0.005,
+          "iva_total_linea": 167.95,
+          "sub_total_base_tp_linea": 0,
+          "categoria_id": "YNih2li8lK8q6YT427IK",
+          "servicio_id": "5HxtGT1Z4O41Cu1K44Gr",
+          "total_linea": 1567.5,
+          "costo_total_linea": 1681.82
+        }
+      ],
+      "terminos_y_condiciones": "Los precios ya incluyen el IVA.\nIncluye Timbre de Prensa.\nLa presente cotización tiene una vigencia de 8 días.\nCualquier servicio solicitado que no esté descrito en la cotización se cobrará extra.\nTipo de cambio es de $ 1.00 por Q. 7.8000",
+      "usuario_id": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "dias_vigencia": 8,
+      "totales": {
+        "isr_calculado": {
+          "monto_tramo_2": 0,
+          "monto_isr_total": 256.64,
+          "monto_tramo_1": 256.64
+        },
+        "tasa_tp_aplicada": 0.005,
+        "monto_iva_total": 615.95,
+        "monto_tp_total": 18.67,
+        "total_descuento_aplicado": 1561.25,
+        "total_tasa_feeglobal_aplicada": 10.1548,
+        "total_cotizacion_final": 5767.5,
+        "total_cotizacion_base": 7328.75,
+        "total_costo_base": 5181.82,
+        "sub_total_base_tp": 3733.33,
+        "sub_total_sin_iva": 5132.88,
+        "tasa_iva_aplicada": 0.12
+      },
+      "estado": "borrador",
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_estado": {
+        "_seconds": 1795561316,
+        "_nanoseconds": 694000000
+      },
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "cliente_id": "5tLOpiu2fQdKhAq8FZHc",
+      "cliente_snapshot": {
+        "email_cliente": "opinedaperez@pinedaypineda.com",
+        "telefono_cliente": ".",
+        "nombre_cliente": "P&P",
+        "contacto_principal": {
+          "telefono": "2374-7000",
+          "nombre": "Oscar Raúl Pineda Pérez"
+        },
+        "direccion_cliente": "Ciudad",
+        "nit_cliente": "106778781"
+      },
+      "fecha_creacion": {
+        "_seconds": 1795561316,
+        "_nanoseconds": 694000000
+      },
+      "forma_pago": "Cheques a nombre de VOICE, S.A.\nDeposito a Cta. Monetaria en Q. No. 7500030916 del Banco BI a nombre de VOICE, S.A.\n50% de anticipo al dar por aceptada esta cotización y 50% al finalizar.",
+      "fecha_emision": {
+        "_seconds": 1795132697,
+        "_nanoseconds": 840000000
+      },
+      "numero_cotizacion": "2026-00137"
     },
     "Jm7Jz28sLxpx4oik6fbs": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
@@ -6674,6 +7054,119 @@
         "_seconds": 1789421004,
         "_nanoseconds": 158000000
       }
+    },
+    "UuMK3CqBUXTCOWuN0zIv": {
+      "terminos_y_condiciones": "Los precios ya incluyen el IVA.\nIncluye Timbre de Prensa.\nLa presente cotización tiene una vigencia de 8 días.\nCualquier servicio solicitado que no esté descrito en la cotización se cobrará extra.\nTipo de cambio es de $ 1.00 por Q. 7.8000",
+      "usuario_id": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "items": [
+        {
+          "tp_total_linea": 18.67,
+          "nombre_servicio": "Video Institucional (1 min)",
+          "precio_venta_base_linea": 5293.75,
+          "total_descuento_aplicado_linea": 1093.7523,
+          "cantidad": 1,
+          "categoria_id": "YNih2li8lK8q6YT427IK",
+          "detalle_queincluyeservicio": "INCLUYE : 1 video en formato horizontal de 1 ● Pre producción: • Reunión kick off con cliente • Guion institucional • Storyline visual ● Producción: • 3-4 horas de grabación en oficinas del cliente • 1 coordinador audiovisual • Iluminación • Equipo profesional de grabación: ( Sony FullFrame a7III, Sony APS-C a6000, Lentes: 50 mm f1.8 / 28-70 mm f3.5, 24-105 f 4.0, Estabilizador DJI Ronin, Micrófonos Hollyland Mark 2) ● Post producción: • Edición • Correción de color • Animación básica de intro/outro • Musicalización con creative commons • Entrega de video en 1080 full HD • 2 rondas de cambios. (Q500 por ronda extra de cambios).",
+          "precio_venta_final_linea": 4200,
+          "tasa_descuento_aplicada": 20.6612,
+          "servicio_id": "wgPtQIKwlY4TXo9LkpAm",
+          "total_linea": 4200,
+          "sub_total_sin_iva_linea": 3733.33,
+          "itp_servicio": true,
+          "iva_total_linea": 448,
+          "sub_total_base_tp_linea": 3733.33,
+          "iva_tasa_linea": 0.12,
+          "costo_total_linea": 3500,
+          "tp_tasa_linea": 0.005
+        },
+        {
+          "total_linea": 1567.5,
+          "servicio_id": "5HxtGT1Z4O41Cu1K44Gr",
+          "tp_total_linea": 0,
+          "precio_venta_final_linea": 1567.5,
+          "detalle_queincluyeservicio": "Por persona: ● Gasolina ● Alimentación para 2 personas",
+          "nombre_servicio": "Viáticos Antigua Guatemala",
+          "total_descuento_aplicado_linea": 467.5006,
+          "sub_total_base_tp_linea": 0,
+          "categoria_id": "YNih2li8lK8q6YT427IK",
+          "sub_total_sin_iva_linea": 1399.55,
+          "tasa_descuento_aplicada": 22.973,
+          "costo_total_linea": 1681.82,
+          "itp_servicio": false,
+          "iva_total_linea": 167.95,
+          "cantidad": 1,
+          "precio_venta_base_linea": 2035,
+          "iva_tasa_linea": 0.12,
+          "tp_tasa_linea": 0.005
+        }
+      ],
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "cliente_snapshot": {
+        "email_cliente": "opinedaperez@pinedaypineda.com",
+        "nombre_cliente": "P&P",
+        "direccion_cliente": "Ciudad",
+        "nit_cliente": "106778781",
+        "contacto_principal": {
+          "telefono": "2374-7000",
+          "nombre": "Oscar Raúl Pineda Pérez"
+        },
+        "telefono_cliente": "."
+      },
+      "dias_vigencia": 8,
+      "cliente_id": "5tLOpiu2fQdKhAq8FZHc",
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "forma_pago": "Cheques a nombre de VOICE, S.A.\nDeposito a Cta. Monetaria en Q. No. 7500030916 del Banco BI a nombre de VOICE, S.A.\n50% de anticipo al dar por aceptada esta cotización y 50% al finalizar.",
+      "estado": "borrador",
+      "totales": {
+        "monto_iva_total": 615.95,
+        "total_cotizacion_final": 5767.5,
+        "total_costo_base": 5181.82,
+        "tasa_iva_aplicada": 0.12,
+        "total_descuento_aplicado": 1561.25,
+        "tasa_tp_aplicada": 0.005,
+        "sub_total_base_tp": 3733.33,
+        "sub_total_sin_iva": 5132.88,
+        "total_cotizacion_base": 7328.75,
+        "total_tasa_feeglobal_aplicada": 10.1548,
+        "monto_tp_total": 18.67,
+        "isr_calculado": {
+          "monto_tramo_1": 256.64,
+          "monto_tramo_2": 0,
+          "monto_isr_total": 256.64
+        }
+      },
+      "financiero_snapshot": {
+        "moneda_destino_id": "gdTGjaaUwZE9Bzr6LPzD",
+        "simbolo_moneda_destino": "$.",
+        "moneda_base_id": "DZcypXh2KQ4BtaietTgN",
+        "incluye_iva": true,
+        "tasa_venta": 7.8,
+        "tasa_compra": 7.8,
+        "fecha_tipocambio": {
+          "_seconds": 1784181600,
+          "_nanoseconds": 0
+        },
+        "simbolo_moneda_base": "Q.",
+        "tipocambio_id": "wcqsCXByF5MhyagqiP3O"
+      },
+      "fecha_creacion": {
+        "_seconds": 1795561690,
+        "_nanoseconds": 661000000
+      },
+      "fecha_ultima_modificacion": {
+        "_seconds": 1795561690,
+        "_nanoseconds": 661000000
+      },
+      "fecha_emision": {
+        "_seconds": 1795132697,
+        "_nanoseconds": 840000000
+      },
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "fecha_estado": {
+        "_seconds": 1795561690,
+        "_nanoseconds": 661000000
+      },
+      "numero_cotizacion": "2026-00139"
     },
     "VNVoYPPqMlbslHGlF2nO": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
@@ -8972,6 +9465,99 @@
         "_nanoseconds": 626000000
       }
     },
+    "kIx08A50IL6LWIgv4D4X": {
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "cliente_id": "9vgZskUCfwZAWxNXUSGJ",
+      "usuario_id": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
+      "fecha_emision": {
+        "_seconds": 1796757164,
+        "_nanoseconds": 544000000
+      },
+      "dias_vigencia": 8,
+      "estado": "borrador",
+      "fecha_estado": {
+        "_seconds": 1796757203,
+        "_nanoseconds": 925000000
+      },
+      "cliente_snapshot": {
+        "nombre_cliente": "FUNDAL",
+        "direccion_cliente": "Ciudad de Guatemala",
+        "nit_cliente": "17975247",
+        "email_cliente": "gestora.proyectos@fundal.org.gt",
+        "telefono_cliente": "+502 4163 8519",
+        "contacto_principal": {
+          "nombre": "Gabriela Saenz",
+          "telefono": "+502 4163 8519"
+        }
+      },
+      "financiero_snapshot": {
+        "tipocambio_id": "wcqsCXByF5MhyagqiP3O",
+        "moneda_base_id": "DZcypXh2KQ4BtaietTgN",
+        "simbolo_moneda_base": "Q.",
+        "moneda_destino_id": "gdTGjaaUwZE9Bzr6LPzD",
+        "simbolo_moneda_destino": "$.",
+        "tasa_compra": 7.8,
+        "tasa_venta": 7.8,
+        "fecha_tipocambio": {
+          "_seconds": 1784181600,
+          "_nanoseconds": 0
+        },
+        "incluye_iva": true
+      },
+      "totales": {
+        "total_costo_base": 0,
+        "total_cotizacion_base": 8000,
+        "total_cotizacion_final": 8000,
+        "total_descuento_aplicado": 0,
+        "total_tasa_feeglobal_aplicada": 100,
+        "tasa_iva_aplicada": 0.12,
+        "monto_iva_total": 853.33,
+        "sub_total_sin_iva": 7111.11,
+        "sub_total_base_tp": 7111.11,
+        "tasa_tp_aplicada": 0.005,
+        "monto_tp_total": 35.56,
+        "isr_calculado": {
+          "monto_tramo_1": 355.56,
+          "monto_tramo_2": 0,
+          "monto_isr_total": 355.56
+        }
+      },
+      "forma_pago": "Cheques a nombre de VOICE, S.A.\nDeposito a Cta. Monetaria en Q. No. 7500030916 del Banco BI a nombre de VOICE, S.A.\n50% de anticipo al dar por aceptada esta cotización y 50% al finalizar.",
+      "terminos_y_condiciones": "Los precios ya incluyen el IVA.\nIncluye Timbre de Prensa.\nLa presente cotización tiene una vigencia de 8 días.\nCualquier servicio solicitado que no esté descrito en la cotización se cobrará extra.\nTipo de cambio es de $ 1.00 por Q. 7.8000",
+      "items": [
+        {
+          "categoria_id": "RjWj7VuYTe3wGJ4xCr6S",
+          "servicio_id": "zTyVnF5XRlv6pMoANn2R",
+          "cantidad": 1,
+          "nombre_servicio": "Campaña Radial PEV",
+          "detalle_queincluyeservicio": "● Elaboración de 1 anuncio radial de 20 segundos. ● Búsqueda de espacios en radios comunitarias en 3-5 ciudades en donde Fundal tenga presencia. ",
+          "itp_servicio": true,
+          "costo_total_linea": 0,
+          "precio_venta_base_linea": 8000,
+          "precio_venta_final_linea": 8000,
+          "tasa_descuento_aplicada": 0,
+          "iva_tasa_linea": 0.12,
+          "tp_tasa_linea": 0.005,
+          "total_descuento_aplicado_linea": 0,
+          "total_linea": 8000,
+          "sub_total_sin_iva_linea": 7111.11,
+          "iva_total_linea": 853.33,
+          "sub_total_base_tp_linea": 7111.11,
+          "tp_total_linea": 35.56
+        }
+      ],
+      "fecha_ultima_modificacion": {
+        "_seconds": 1796757203,
+        "_nanoseconds": 925000000
+      },
+      "usuario_ultima_modificacion": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
+      "numero_cotizacion": "2026-00145",
+      "fecha_creacion": {
+        "_seconds": 1796757206,
+        "_nanoseconds": 980000000
+      },
+      "usuario_creo": "FvE99qZDTsNktMUUJTsvCQ677Kk1"
+    },
     "kLXgks2geC3z9irrRV8K": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
       "cliente_id": "JFVZSGppW6VfCG7m9pKY",
@@ -9371,17 +9957,8 @@
     "mJjJqGKwVM8X0f2L7O3U": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
       "cliente_id": "GBn3jlKGs7iVc3cBTRtH",
-      "usuario_id": "VjB1noMEfdN5cNNzkfcIL0lnZkn2",
-      "fecha_emision": {
-        "_seconds": 1790268035,
-        "_nanoseconds": 965000000
-      },
       "dias_vigencia": 8,
       "estado": "borrador",
-      "fecha_estado": {
-        "_seconds": 1790269338,
-        "_nanoseconds": 485000000
-      },
       "cliente_snapshot": {
         "nombre_cliente": "Rush Creative",
         "direccion_cliente": "Guatemala",
@@ -9407,59 +9984,68 @@
         },
         "incluye_iva": true
       },
-      "totales": {
-        "total_costo_base": 5000,
-        "total_cotizacion_base": 7756.41,
-        "total_cotizacion_final": 8000,
-        "total_descuento_aplicado": -243.59,
-        "total_tasa_feeglobal_aplicada": 37.5,
-        "tasa_iva_aplicada": 0.12,
-        "monto_iva_total": 853.33,
-        "sub_total_sin_iva": 7111.11,
-        "sub_total_base_tp": 7111.11,
-        "tasa_tp_aplicada": 0.005,
-        "monto_tp_total": 35.56,
-        "isr_calculado": {
-          "monto_tramo_1": 355.56,
-          "monto_tramo_2": 0,
-          "monto_isr_total": 355.56
-        }
-      },
       "forma_pago": "Cheques a nombre de VOICE, S.A.\nDeposito a Cta. Monetaria en Q. No. 7500030916 del Banco BI a nombre de VOICE, S.A.\n50% de anticipo al dar por aceptada esta cotización y 50% al finalizar.",
       "terminos_y_condiciones": "Los precios ya incluyen el IVA.\nIncluye Timbre de Prensa.\nLa presente cotización tiene una vigencia de 8 días.\nCualquier servicio solicitado que no esté descrito en la cotización se cobrará extra.\nTipo de cambio es de $ 1.00 por Q. 7.8000",
-      "items": [
-        {
-          "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
-          "servicio_id": "dhNzZmDozs8xYHPnNXtp",
-          "cantidad": 1,
-          "nombre_servicio": "Convocatoria a medios (entre agencias)",
-          "detalle_queincluyeservicio": "INCLUYE: ● Reunión de kick off con equipo Rush ● Selección de medios y periodistas ● Invitación a medios ● Elaboración de comunicado ● Atención a medios el día del evento (1 ejecutiva) ● Seguimiento a medios y solicitudes ● Envío de comunicado push sobre la actividad ● Monitoreo digital  ● Informe final",
-          "itp_servicio": true,
-          "costo_total_linea": 5000,
-          "precio_venta_base_linea": 7756.41,
-          "precio_venta_final_linea": 8000,
-          "tasa_descuento_aplicada": -3.1405,
-          "iva_tasa_linea": 0.12,
-          "tp_tasa_linea": 0.005,
-          "total_descuento_aplicado_linea": -243.5901,
-          "total_linea": 8000,
-          "sub_total_sin_iva_linea": 7111.11,
-          "iva_total_linea": 853.33,
-          "sub_total_base_tp_linea": 7111.11,
-          "tp_total_linea": 35.56
-        }
-      ],
-      "fecha_ultima_modificacion": {
-        "_seconds": 1790269338,
-        "_nanoseconds": 485000000
-      },
-      "usuario_ultima_modificacion": "VjB1noMEfdN5cNNzkfcIL0lnZkn2",
       "numero_cotizacion": "2026-00104",
       "fecha_creacion": {
         "_seconds": 1790269339,
         "_nanoseconds": 184000000
       },
-      "usuario_creo": "VjB1noMEfdN5cNNzkfcIL0lnZkn2"
+      "usuario_creo": "VjB1noMEfdN5cNNzkfcIL0lnZkn2",
+      "usuario_id": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
+      "usuario_ultima_modificacion": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
+      "items": [
+        {
+          "precio_venta_final_linea": 7000,
+          "nombre_servicio": "Convocatoria a medios (entre agencias)",
+          "precio_venta_base_linea": 7756.41,
+          "iva_total_linea": 746.67,
+          "iva_tasa_linea": 0.12,
+          "costo_total_linea": 5000,
+          "tasa_descuento_aplicada": 9.7521,
+          "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
+          "total_linea": 7000,
+          "tp_total_linea": 31.11,
+          "cantidad": 1,
+          "tp_tasa_linea": 0.005,
+          "sub_total_sin_iva_linea": 6222.22,
+          "sub_total_base_tp_linea": 6222.22,
+          "total_descuento_aplicado_linea": 756.4129,
+          "detalle_queincluyeservicio": "INCLUYE: ● Reunión de kick off con equipo Rush ● Selección de medios y periodistas ● Invitación a medios ● Elaboración de comunicado ● Atención a medios el día del evento (1 ejecutiva) ● Seguimiento a medios y solicitudes ● Envío de comunicado push sobre la actividad ● Monitoreo digital  ● Informe final",
+          "servicio_id": "dhNzZmDozs8xYHPnNXtp",
+          "itp_servicio": true
+        }
+      ],
+      "totales": {
+        "total_costo_base": 5000,
+        "total_cotizacion_base": 7756.41,
+        "total_cotizacion_final": 7000,
+        "total_descuento_aplicado": 756.41,
+        "total_tasa_feeglobal_aplicada": 28.5714,
+        "tasa_iva_aplicada": 0.12,
+        "monto_iva_total": 746.67,
+        "sub_total_sin_iva": 6222.22,
+        "sub_total_base_tp": 6222.22,
+        "tasa_tp_aplicada": 0.005,
+        "monto_tp_total": 31.11,
+        "isr_calculado": {
+          "monto_tramo_1": 311.11,
+          "monto_tramo_2": 0,
+          "monto_isr_total": 311.11
+        }
+      },
+      "fecha_estado": {
+        "_seconds": 1795801297,
+        "_nanoseconds": 802000000
+      },
+      "fecha_emision": {
+        "_seconds": 1795797635,
+        "_nanoseconds": 965000000
+      },
+      "fecha_ultima_modificacion": {
+        "_seconds": 1795801297,
+        "_nanoseconds": 802000000
+      }
     },
     "mu6irIKwsLRF4KNiPhnE": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
@@ -9953,6 +10539,119 @@
         "_seconds": 1788203371,
         "_nanoseconds": 647000000
       }
+    },
+    "onQRpEKwxaLmBbXbo5bF": {
+      "fecha_estado": {
+        "_seconds": 1795561440,
+        "_nanoseconds": 130000000
+      },
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "financiero_snapshot": {
+        "fecha_tipocambio": {
+          "_seconds": 1784181600,
+          "_nanoseconds": 0
+        },
+        "tasa_compra": 7.8,
+        "simbolo_moneda_base": "Q.",
+        "moneda_destino_id": "gdTGjaaUwZE9Bzr6LPzD",
+        "tasa_venta": 7.8,
+        "moneda_base_id": "DZcypXh2KQ4BtaietTgN",
+        "simbolo_moneda_destino": "$.",
+        "incluye_iva": true,
+        "tipocambio_id": "wcqsCXByF5MhyagqiP3O"
+      },
+      "usuario_id": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_creacion": {
+        "_seconds": 1795561440,
+        "_nanoseconds": 130000000
+      },
+      "fecha_emision": {
+        "_seconds": 1795132697,
+        "_nanoseconds": 840000000
+      },
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "cliente_id": "5tLOpiu2fQdKhAq8FZHc",
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_ultima_modificacion": {
+        "_seconds": 1795561440,
+        "_nanoseconds": 130000000
+      },
+      "totales": {
+        "total_cotizacion_base": 7328.75,
+        "total_tasa_feeglobal_aplicada": 10.1548,
+        "tasa_tp_aplicada": 0.005,
+        "monto_iva_total": 615.95,
+        "sub_total_base_tp": 3733.33,
+        "isr_calculado": {
+          "monto_tramo_1": 256.64,
+          "monto_isr_total": 256.64,
+          "monto_tramo_2": 0
+        },
+        "total_descuento_aplicado": 1561.25,
+        "sub_total_sin_iva": 5132.88,
+        "monto_tp_total": 18.67,
+        "tasa_iva_aplicada": 0.12,
+        "total_cotizacion_final": 5767.5,
+        "total_costo_base": 5181.82
+      },
+      "dias_vigencia": 8,
+      "items": [
+        {
+          "tp_total_linea": 18.67,
+          "iva_tasa_linea": 0.12,
+          "nombre_servicio": "Video Institucional (1 min)",
+          "tasa_descuento_aplicada": 20.6612,
+          "precio_venta_base_linea": 5293.75,
+          "detalle_queincluyeservicio": "INCLUYE : 1 video en formato horizontal de 1 ● Pre producción: • Reunión kick off con cliente • Guion institucional • Storyline visual ● Producción: • 3-4 horas de grabación en oficinas del cliente • 1 coordinador audiovisual • Iluminación • Equipo profesional de grabación: ( Sony FullFrame a7III, Sony APS-C a6000, Lentes: 50 mm f1.8 / 28-70 mm f3.5, 24-105 f 4.0, Estabilizador DJI Ronin, Micrófonos Hollyland Mark 2) ● Post producción: • Edición • Correción de color • Animación básica de intro/outro • Musicalización con creative commons • Entrega de video en 1080 full HD • 2 rondas de cambios. (Q500 por ronda extra de cambios).",
+          "costo_total_linea": 3500,
+          "categoria_id": "YNih2li8lK8q6YT427IK",
+          "total_descuento_aplicado_linea": 1093.7523,
+          "sub_total_sin_iva_linea": 3733.33,
+          "tp_tasa_linea": 0.005,
+          "servicio_id": "wgPtQIKwlY4TXo9LkpAm",
+          "total_linea": 4200,
+          "itp_servicio": true,
+          "iva_total_linea": 448,
+          "cantidad": 1,
+          "sub_total_base_tp_linea": 3733.33,
+          "precio_venta_final_linea": 4200
+        },
+        {
+          "cantidad": 1,
+          "itp_servicio": false,
+          "sub_total_base_tp_linea": 0,
+          "iva_tasa_linea": 0.12,
+          "nombre_servicio": "Viáticos Antigua Guatemala",
+          "tp_total_linea": 0,
+          "detalle_queincluyeservicio": "Por persona: ● Gasolina ● Alimentación para 2 personas",
+          "precio_venta_final_linea": 1567.5,
+          "total_descuento_aplicado_linea": 467.5006,
+          "tasa_descuento_aplicada": 22.973,
+          "costo_total_linea": 1681.82,
+          "tp_tasa_linea": 0.005,
+          "categoria_id": "YNih2li8lK8q6YT427IK",
+          "sub_total_sin_iva_linea": 1399.55,
+          "total_linea": 1567.5,
+          "servicio_id": "5HxtGT1Z4O41Cu1K44Gr",
+          "iva_total_linea": 167.95,
+          "precio_venta_base_linea": 2035
+        }
+      ],
+      "terminos_y_condiciones": "Los precios ya incluyen el IVA.\nIncluye Timbre de Prensa.\nLa presente cotización tiene una vigencia de 8 días.\nCualquier servicio solicitado que no esté descrito en la cotización se cobrará extra.\nTipo de cambio es de $ 1.00 por Q. 7.8000",
+      "cliente_snapshot": {
+        "telefono_cliente": ".",
+        "email_cliente": "opinedaperez@pinedaypineda.com",
+        "direccion_cliente": "Ciudad",
+        "nombre_cliente": "P&P",
+        "nit_cliente": "106778781",
+        "contacto_principal": {
+          "nombre": "Oscar Raúl Pineda Pérez",
+          "telefono": "2374-7000"
+        }
+      },
+      "estado": "borrador",
+      "forma_pago": "Cheques a nombre de VOICE, S.A.\nDeposito a Cta. Monetaria en Q. No. 7500030916 del Banco BI a nombre de VOICE, S.A.\n50% de anticipo al dar por aceptada esta cotización y 50% al finalizar.",
+      "numero_cotizacion": "2026-00138"
     },
     "orBHMiQT8h1JLPuCmPB3": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
@@ -11096,6 +11795,99 @@
         "_nanoseconds": 144000000
       }
     },
+    "u2ynhB1JERO3wqShOGWJ": {
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "cliente_id": "wXZPnSERaVR95VOns3IV",
+      "usuario_id": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_emision": {
+        "_seconds": 1796686098,
+        "_nanoseconds": 344000000
+      },
+      "dias_vigencia": 8,
+      "estado": "borrador",
+      "cliente_snapshot": {
+        "nombre_cliente": "Automaq Guatemala",
+        "direccion_cliente": "Ciudad de Guatemala",
+        "nit_cliente": "8318486-4",
+        "email_cliente": "Crodas@grupoautocom.com",
+        "telefono_cliente": "+502 4140 4543",
+        "contacto_principal": {
+          "nombre": "Claudia Rodas",
+          "telefono": "+502 4140 4543"
+        }
+      },
+      "financiero_snapshot": {
+        "tipocambio_id": "Qz6LK7kDkoEdOHiw6D1p",
+        "moneda_base_id": "DZcypXh2KQ4BtaietTgN",
+        "simbolo_moneda_base": "Q.",
+        "moneda_destino_id": "gdTGjaaUwZE9Bzr6LPzD",
+        "simbolo_moneda_destino": "$.",
+        "tasa_compra": 7.8,
+        "tasa_venta": 7.8,
+        "fecha_tipocambio": {
+          "_seconds": 1793858400,
+          "_nanoseconds": 0
+        },
+        "incluye_iva": true
+      },
+      "forma_pago": "Cheques a nombre de VOICE, S.A.\nDeposito a Cta. Monetaria en Q. No. 7500030916 del Banco BI a nombre de VOICE, S.A.\n50% de anticipo al dar por aceptada esta cotización y 50% al finalizar.",
+      "terminos_y_condiciones": "Los precios ya incluyen el IVA.\nIncluye Timbre de Prensa.\nLa presente cotización tiene una vigencia de 8 días.\nCualquier servicio solicitado que no esté descrito en la cotización se cobrará extra.\nTipo de cambio es de $ 1.00 por Q. 7.8000",
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "numero_cotizacion": "2026-00143",
+      "fecha_creacion": {
+        "_seconds": 1796694538,
+        "_nanoseconds": 997000000
+      },
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "totales": {
+        "total_costo_base": 8100,
+        "total_cotizacion_base": 9801,
+        "total_cotizacion_final": 9800,
+        "total_descuento_aplicado": 1,
+        "total_tasa_feeglobal_aplicada": 17.3469,
+        "tasa_iva_aplicada": 0.12,
+        "monto_iva_total": 1045.33,
+        "sub_total_sin_iva": 8711.11,
+        "sub_total_base_tp": 8711.11,
+        "tasa_tp_aplicada": 0.005,
+        "monto_tp_total": 43.56,
+        "isr_calculado": {
+          "monto_tramo_1": 435.56,
+          "monto_tramo_2": 0,
+          "monto_isr_total": 435.56
+        }
+      },
+      "fecha_estado": {
+        "_seconds": 1796696093,
+        "_nanoseconds": 438000000
+      },
+      "fecha_ultima_modificacion": {
+        "_seconds": 1796696093,
+        "_nanoseconds": 438000000
+      },
+      "items": [
+        {
+          "detalle_queincluyeservicio": "INCLUYE: ● Edición. revisión y/o adecuación del comunicado de prensa ● Distribución del comunicado de prensa y materiales de apoyo a medios ● Seguimiento a periodistas para promover su publicación ● Gestión de solicitudes de información adicional ● Se asegura publicación en un medio Tier 1 (PL.Soy502 digital o Nuestro Diario Regional) ● Monitoreo de publicaciones ● Informe de resultados y clippings de TV y radio ",
+          "nombre_servicio": "Manejo de comunicado y medios",
+          "precio_venta_final_linea": 9800,
+          "cantidad": 1,
+          "tasa_descuento_aplicada": 0.0102,
+          "sub_total_sin_iva_linea": 8711.11,
+          "tp_tasa_linea": 0.005,
+          "iva_total_linea": 1045.33,
+          "costo_total_linea": 8100,
+          "tp_total_linea": 43.56,
+          "servicio_id": "yR0hq8AUOBcB3koaqrjs",
+          "iva_tasa_linea": 0.12,
+          "total_descuento_aplicado_linea": 0.9997,
+          "precio_venta_base_linea": 9801,
+          "sub_total_base_tp_linea": 8711.11,
+          "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
+          "itp_servicio": true,
+          "total_linea": 9800
+        }
+      ]
+    },
     "uGpL2mkkwiNQ83iCnLLk": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
       "cliente_id": "wDT9dfc2IvjqueIDaoCc",
@@ -11671,6 +12463,103 @@
       "fecha_ultima_modificacion": {
         "_seconds": 1791227318,
         "_nanoseconds": 43000000
+      }
+    },
+    "wOSJ6uZj7Kpa9dJjONPw": {
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "cliente_id": "JFVZSGppW6VfCG7m9pKY",
+      "usuario_id": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
+      "dias_vigencia": 8,
+      "cliente_snapshot": {
+        "nombre_cliente": "Vistage",
+        "direccion_cliente": "Ciudad",
+        "nit_cliente": "120457954",
+        "email_cliente": "julian.castro@vistage.cr",
+        "telefono_cliente": ".",
+        "contacto_principal": {
+          "nombre": "Julian Castro",
+          "telefono": "."
+        }
+      },
+      "financiero_snapshot": {
+        "tipocambio_id": "wcqsCXByF5MhyagqiP3O",
+        "moneda_base_id": "DZcypXh2KQ4BtaietTgN",
+        "simbolo_moneda_base": "Q.",
+        "moneda_destino_id": "gdTGjaaUwZE9Bzr6LPzD",
+        "simbolo_moneda_destino": "$.",
+        "tasa_compra": 7.8,
+        "tasa_venta": 7.8,
+        "fecha_tipocambio": {
+          "_seconds": 1784181600,
+          "_nanoseconds": 0
+        },
+        "incluye_iva": true
+      },
+      "totales": {
+        "total_costo_base": 0,
+        "total_cotizacion_base": 174.03,
+        "total_cotizacion_final": 800,
+        "total_descuento_aplicado": -625.97,
+        "total_tasa_feeglobal_aplicada": 100,
+        "tasa_iva_aplicada": 0.12,
+        "monto_iva_total": 85.71,
+        "sub_total_sin_iva": 714.29,
+        "sub_total_base_tp": 0,
+        "tasa_tp_aplicada": 0.005,
+        "monto_tp_total": 0,
+        "isr_calculado": {
+          "monto_tramo_1": 35.71,
+          "monto_tramo_2": 0,
+          "monto_isr_total": 35.71
+        }
+      },
+      "forma_pago": "Cheques a nombre de VOICE, S.A.\nDeposito a Cta. Monetaria en Q. No. 7500030916 del Banco BI a nombre de VOICE, S.A.\n50% de anticipo al dar por aceptada esta cotización y 50% al finalizar.",
+      "terminos_y_condiciones": "Los precios ya incluyen el IVA.\nIncluye Timbre de Prensa.\nLa presente cotización tiene una vigencia de 8 días.\nCualquier servicio solicitado que no esté descrito en la cotización se cobrará extra.\nTipo de cambio es de $ 1.00 por Q. 7.8000",
+      "numero_cotizacion": "2026-00140",
+      "fecha_creacion": {
+        "_seconds": 1796254840,
+        "_nanoseconds": 708000000
+      },
+      "usuario_creo": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
+      "fecha_emision": {
+        "_seconds": 1796427376,
+        "_nanoseconds": 693000000
+      },
+      "items": [
+        {
+          "sub_total_base_tp_linea": 0,
+          "sub_total_sin_iva_linea": 714.29,
+          "total_linea": 800,
+          "costo_total_linea": 0,
+          "itp_servicio": false,
+          "iva_total_linea": 85.71,
+          "cantidad": 1,
+          "detalle_queincluyeservicio": "Apoyo en cotización del espacio (venue)",
+          "precio_venta_final_linea": 800,
+          "tp_total_linea": 0,
+          "total_descuento_aplicado_linea": -625.9701,
+          "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
+          "tasa_descuento_aplicada": -359.6909,
+          "tp_tasa_linea": 0.005,
+          "nombre_servicio": "",
+          "servicio_id": "S4Azmns84utWxVXhVoXJ",
+          "iva_tasa_linea": 0.12,
+          "precio_venta_base_linea": 174.03
+        }
+      ],
+      "fecha_aceptacion": {
+        "_seconds": 1796701782,
+        "_nanoseconds": 252000000
+      },
+      "estado": "aceptada",
+      "fecha_estado": {
+        "_seconds": 1796701782,
+        "_nanoseconds": 252000000
+      },
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_ultima_modificacion": {
+        "_seconds": 1796701784,
+        "_nanoseconds": 192000000
       }
     },
     "wrJ5TMY8jUpRJbx3mRRb": {
@@ -13383,6 +14272,159 @@
         "_seconds": 1794944221,
         "_nanoseconds": 143000000
       }
+    },
+    "zPip6woD1qJHQnwg9ES5": {
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "cliente_id": "GBn3jlKGs7iVc3cBTRtH",
+      "usuario_id": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_emision": {
+        "_seconds": 1796410331,
+        "_nanoseconds": 50000000
+      },
+      "dias_vigencia": 8,
+      "estado": "borrador",
+      "cliente_snapshot": {
+        "nombre_cliente": "Rush Creative",
+        "direccion_cliente": "Guatemala",
+        "nit_cliente": "115084347",
+        "email_cliente": "social@rushgt.com",
+        "telefono_cliente": "4013 5649",
+        "contacto_principal": {
+          "nombre": "Melani Franco",
+          "telefono": "+502 3072 0358"
+        }
+      },
+      "financiero_snapshot": {
+        "tipocambio_id": "Qz6LK7kDkoEdOHiw6D1p",
+        "moneda_base_id": "DZcypXh2KQ4BtaietTgN",
+        "simbolo_moneda_base": "Q.",
+        "moneda_destino_id": "gdTGjaaUwZE9Bzr6LPzD",
+        "simbolo_moneda_destino": "$.",
+        "tasa_compra": 7.8,
+        "tasa_venta": 7.8,
+        "fecha_tipocambio": {
+          "_seconds": 1793858400,
+          "_nanoseconds": 0
+        },
+        "incluye_iva": true
+      },
+      "forma_pago": "Cheques a nombre de VOICE, S.A.\nDeposito a Cta. Monetaria en Q. No. 7500030916 del Banco BI a nombre de VOICE, S.A.\n50% de anticipo al dar por aceptada esta cotización y 50% al finalizar.",
+      "terminos_y_condiciones": "Los precios ya incluyen el IVA.\nIncluye Timbre de Prensa.\nLa presente cotización tiene una vigencia de 8 días.\nCualquier servicio solicitado que no esté descrito en la cotización se cobrará extra.\nTipo de cambio es de $ 1.00 por Q. 7.8000",
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "numero_cotizacion": "2026-00142",
+      "fecha_creacion": {
+        "_seconds": 1796416279,
+        "_nanoseconds": 309000000
+      },
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "totales": {
+        "total_costo_base": 24000,
+        "total_cotizacion_base": 35221.49,
+        "total_cotizacion_final": 71617.17,
+        "total_descuento_aplicado": -36395.68,
+        "total_tasa_feeglobal_aplicada": 66.4885,
+        "tasa_iva_aplicada": 0.12,
+        "monto_iva_total": 7639.17,
+        "sub_total_sin_iva": 63659.7,
+        "sub_total_base_tp": 63659.71,
+        "tasa_tp_aplicada": 0.005,
+        "monto_tp_total": 318.3,
+        "isr_calculado": {
+          "monto_tramo_1": 1500,
+          "monto_tramo_2": 2356.18,
+          "monto_isr_total": 3856.18
+        }
+      },
+      "fecha_estado": {
+        "_seconds": 1796432546,
+        "_nanoseconds": 300000000
+      },
+      "fecha_ultima_modificacion": {
+        "_seconds": 1796432546,
+        "_nanoseconds": 300000000
+      },
+      "items": [
+        {
+          "tp_tasa_linea": 0.005,
+          "tasa_descuento_aplicada": -3.1405,
+          "costo_total_linea": 5000,
+          "nombre_servicio": "Convocatoria a medios (entre agencias)",
+          "total_descuento_aplicado_linea": -243.5901,
+          "itp_servicio": true,
+          "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
+          "precio_venta_final_linea": 8000,
+          "precio_venta_base_linea": 7756.41,
+          "iva_tasa_linea": 0.12,
+          "sub_total_base_tp_linea": 7111.11,
+          "detalle_queincluyeservicio": "INCLUYE: ● Reunión de kick off con el cliente ● Selección de medios y periodistas ● Invitación a medios ● Elaboración de comunicado ● Atención a medios el día del evento (1 ejecutiva) ● Seguimiento a medios y solicitudes ● Monitoreo digital  ● Informe final",
+          "servicio_id": "dhNzZmDozs8xYHPnNXtp",
+          "tp_total_linea": 35.56,
+          "sub_total_sin_iva_linea": 7111.11,
+          "total_linea": 8000,
+          "iva_total_linea": 853.33,
+          "cantidad": 1
+        },
+        {
+          "costo_total_linea": 5000,
+          "tp_total_linea": 18.89,
+          "sub_total_base_tp_linea": 3777.78,
+          "tp_tasa_linea": 0.005,
+          "sub_total_sin_iva_linea": 3777.78,
+          "iva_tasa_linea": 0.12,
+          "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
+          "cantidad": 1,
+          "itp_servicio": true,
+          "iva_total_linea": 453.33,
+          "total_descuento_aplicado_linea": 4392.8632,
+          "precio_venta_final_linea": 4250,
+          "tasa_descuento_aplicada": 50.8265,
+          "detalle_queincluyeservicio": "INCLUYE: ● Selección de medios ● Gestión de entrevistas ● Mínimo de 3 espacios ● Elaboración de mensajes clave ● Acompañamiento de ser necesario ● Monitoreo de notas y/o clippings ● Informe final",
+          "precio_venta_base_linea": 8642.86,
+          "servicio_id": "033cLjBMglorcozYsfEP",
+          "nombre_servicio": "Gira de medios ",
+          "total_linea": 4250
+        },
+        {
+          "nombre_servicio": "Marketing de contenido",
+          "itp_servicio": true,
+          "detalle_queincluyeservicio": "INCLUYE: ● Gestión y coordinación de espacio en medio Tier 1 (Prensa Libre. Soy502 o Look ) ● Publicación en formato digital y 1 historia en una red social ● Adaptación por el medio de comunicado o información enviada ● Coordinación de aprobación y publicación con el medio ● Seguimiento posterior a la publicación ● Entrega de evidencia de publicación",
+          "tasa_descuento_aplicada": 0,
+          "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
+          "precio_venta_base_linea": 9411.11,
+          "tp_tasa_linea": 0.005,
+          "precio_venta_final_linea": 9411.11,
+          "costo_total_linea": 7000,
+          "iva_total_linea": 1003.85,
+          "sub_total_base_tp_linea": 8365.43,
+          "total_descuento_aplicado_linea": 0,
+          "tp_total_linea": 41.83,
+          "cantidad": 1,
+          "servicio_id": "oAn97i28sqhW9vrak4Aw",
+          "sub_total_sin_iva_linea": 8365.43,
+          "total_linea": 9411.11,
+          "iva_tasa_linea": 0.12
+        },
+        {
+          "tp_total_linea": 222.03,
+          "sub_total_sin_iva_linea": 44405.39,
+          "detalle_queincluyeservicio": "INCLUYE: ● Gestión y coordinación de espacio en VOGUE LATAM ● Basic Native Package ● Publicación digtital de nota/comunicado en página web ● Coordinación de aprobación y publicación con el medio ● Seguimiento posterior a la publicación ● Entrega de evidencia de publicación ",
+          "sub_total_base_tp_linea": 44405.39,
+          "cantidad": 1,
+          "precio_venta_final_linea": 49956.06,
+          "iva_tasa_linea": 0.12,
+          "nombre_servicio": "Marketing de contenido",
+          "precio_venta_base_linea": 9411.11,
+          "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
+          "itp_servicio": true,
+          "servicio_id": "oAn97i28sqhW9vrak4Aw",
+          "total_linea": 49956.06,
+          "tp_tasa_linea": 0.005,
+          "total_descuento_aplicado_linea": -40544.9535,
+          "tasa_descuento_aplicada": -430.8201,
+          "iva_total_linea": 5328.65,
+          "costo_total_linea": 7000
+        }
+      ]
     }
   },
   "empresas": {
@@ -19270,6 +20312,65 @@
         }
       ]
     },
+    "QLg5qy8R0sXz5MxozsW2": {
+      "nombre_servicio": "",
+      "detalle_queincluyeservicio": "",
+      "itp": false,
+      "estado": "activo",
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "categoria_id": "RjWj7VuYTe3wGJ4xCr6S",
+      "fecha_estado": {
+        "_seconds": 1796756706,
+        "_nanoseconds": 253000000
+      },
+      "usuario_creo": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
+      "fecha_creacion": {
+        "_seconds": 1796756706,
+        "_nanoseconds": 253000000
+      },
+      "usuario_ultima_modificacion": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
+      "fecha_ultima_modificacion": {
+        "_seconds": 1796756706,
+        "_nanoseconds": 253000000
+      },
+      "precios_calculados": {
+        "costo_total_base": 0,
+        "tasa_ganancia_global": 0,
+        "valorfee_global": 0,
+        "costo_mas_feeglobal": 0,
+        "tasa_impuestos": 21,
+        "valor_impuestos": 0,
+        "precio_venta_base": 0,
+        "tipocambio_id": null,
+        "tipocambio_tasa_compra": 0,
+        "tipocambio_moneda_base_id": null,
+        "tipocambio_moneda_base_simbolo": null,
+        "tipocambio_moneda_destino_id": null,
+        "tipocambio_moneda_destino_simbolo": null,
+        "tipocambios_fecha_tipocambio": null
+      },
+      "rubros_detalle": [
+        {
+          "descripcion_costo": "",
+          "valor": 0,
+          "tasa_fee": 0
+        }
+      ],
+      "rubros_historial": [
+        {
+          "fecha": {
+            "_seconds": 1796756706,
+            "_nanoseconds": 253000000
+          },
+          "costo_total_base_ant": 0,
+          "precio_venta_base_ant": 0,
+          "tasa_ganancia_global_ant": 0,
+          "costo_total_base": 0,
+          "precio_venta_base": 0,
+          "tasa_ganancia_global": 0
+        }
+      ]
+    },
     "R6d39cwoIIonV38etdeW": {
       "itp": true,
       "estado": "activo",
@@ -22830,45 +23931,47 @@
     },
     "yR0hq8AUOBcB3koaqrjs": {
       "nombre_servicio": "Manejo de comunicado y medios",
-      "detalle_queincluyeservicio": "INCLUYE: ● Reunión Kick off con el cliente ● Elaboración de comunicado ● Envío orgánico a medios de comunicación priorizados  ● Seguimiento a publicaciones y/o solicitudes de medios ● Monitoreo digital ● Mínimo de dos publicaciones T1 (Prensa Libre, Guatemala.com, República) ● Informe final",
       "itp": true,
       "estado": "activo",
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
       "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
-      "fecha_estado": {
-        "_seconds": 1778887153,
-        "_nanoseconds": 10000000
-      },
       "usuario_creo": "VjB1noMEfdN5cNNzkfcIL0lnZkn2",
       "fecha_creacion": {
         "_seconds": 1778887153,
         "_nanoseconds": 10000000
       },
-      "usuario_ultima_modificacion": "VjB1noMEfdN5cNNzkfcIL0lnZkn2",
-      "fecha_ultima_modificacion": {
-        "_seconds": 1778887153,
-        "_nanoseconds": 10000000
-      },
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
       "precios_calculados": {
-        "costo_total_base": 0,
+        "costo_total_base": 8100,
         "tasa_ganancia_global": 0,
         "valorfee_global": 0,
-        "costo_mas_feeglobal": 0,
+        "costo_mas_feeglobal": 8100,
         "tasa_impuestos": 21,
-        "valor_impuetos": 0,
-        "precio_venta_base": 0,
-        "tipocambio_id": null,
-        "tipocambio_tasa_compra": 0,
-        "tipocambio_moneda_base_id": null,
-        "tipocambio_moneda_base_simbolo": null,
-        "tipocambio_moneda_destino_id": null,
-        "tipocambio_moneda_destino_simbolo": null,
-        "tipocambios_fecha_tipocambio": null
+        "valor_impuestos": 1701,
+        "precio_venta_base": 9801,
+        "iva_porcentaje": 12,
+        "isr_porcentaje_manual": 7,
+        "itp_porcentaje_manual": 0.5,
+        "tipocambio_id": "Qz6LK7kDkoEdOHiw6D1p",
+        "tipocambio_tasa_compra": 7.8,
+        "tipocambios_fecha_tipocambio": {
+          "_seconds": 1793858400,
+          "_nanoseconds": 0
+        },
+        "tipocambio_moneda_base_id": "DZcypXh2KQ4BtaietTgN",
+        "tipocambio_moneda_base_simbolo": "Q.",
+        "tipocambio_moneda_destino_id": "gdTGjaaUwZE9Bzr6LPzD",
+        "tipocambio_moneda_destino_simbolo": "$."
       },
       "rubros_detalle": [
         {
-          "descripcion_costo": "",
-          "valor": 0,
+          "descripcion_costo": "Soy502",
+          "valor": 5100,
+          "tasa_fee": 0
+        },
+        {
+          "descripcion_costo": "Fee VOICE",
+          "valor": 3000,
           "tasa_fee": 0
         }
       ],
@@ -22884,8 +23987,41 @@
           "costo_total_base": 0,
           "precio_venta_base": 0,
           "tasa_ganancia_global": 0
+        },
+        {
+          "costo_total_base_ant": 0,
+          "precio_venta_base_ant": 0,
+          "tasa_ganancia_global_ant": 0,
+          "costo_total_base": 6000,
+          "precio_venta_base": 7663.33,
+          "tasa_ganancia_global": 5.263157894736838,
+          "fecha": {
+            "_seconds": 1796694925,
+            "_nanoseconds": 920000000
+          }
+        },
+        {
+          "costo_total_base_ant": 6000,
+          "precio_venta_base_ant": 7663.33,
+          "tasa_ganancia_global_ant": 5.263157894736838,
+          "costo_total_base": 8100,
+          "precio_venta_base": 9801,
+          "tasa_ganancia_global": 0,
+          "fecha": {
+            "_seconds": 1796695656,
+            "_nanoseconds": 230000000
+          }
         }
-      ]
+      ],
+      "fecha_estado": {
+        "_seconds": 1796695897,
+        "_nanoseconds": 851000000
+      },
+      "detalle_queincluyeservicio": "INCLUYE: ● Edición, revisión y/o adecuación del comunicado de prensa ● Distribución del comunicado de prensa y materiales de apoyo a medios ● Seguimiento a periodistas para promover su publicación ● Gestión de solicitudes de información adicional ● Se asegura medio Tier 1 (Soy502 digital o 1/4 de página en Nuestro Diario Metropolitano) ● Monitoreo de publicaciones ● Informe de resultados y clippings de TV y radio.",
+      "fecha_ultima_modificacion": {
+        "_seconds": 1796695897,
+        "_nanoseconds": 851000000
+      }
     },
     "yw49cWE2IU0sMnghv8Wk": {
       "nombre_servicio": "Paquete de pauta ",
@@ -22957,6 +24093,95 @@
           "fecha": {
             "_seconds": 1776798168,
             "_nanoseconds": 806000000
+          }
+        }
+      ]
+    },
+    "zTyVnF5XRlv6pMoANn2R": {
+      "nombre_servicio": "Campaña Radial PEV",
+      "itp": true,
+      "estado": "activo",
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "categoria_id": "RjWj7VuYTe3wGJ4xCr6S",
+      "usuario_creo": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
+      "fecha_creacion": {
+        "_seconds": 1796756704,
+        "_nanoseconds": 929000000
+      },
+      "usuario_ultima_modificacion": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
+      "detalle_queincluyeservicio": "● Elaboración de 1 anuncio radial de 20 segundos. ● Búsqueda de espacios en radios comunitarias en 3-5 ciudades en donde Fundal tenga presencia. ",
+      "fecha_estado": {
+        "_seconds": 1796756994,
+        "_nanoseconds": 905000000
+      },
+      "precios_calculados": {
+        "costo_total_base": 0,
+        "tasa_ganancia_global": 100,
+        "valorfee_global": 0,
+        "costo_mas_feeglobal": 6611.570247933884,
+        "tasa_impuestos": 21,
+        "valor_impuestos": 1388.4297520661157,
+        "precio_venta_base": 8000,
+        "iva_porcentaje": 12,
+        "isr_porcentaje_manual": 7,
+        "itp_porcentaje_manual": 0.5,
+        "tipocambio_id": "wcqsCXByF5MhyagqiP3O",
+        "tipocambio_tasa_compra": 7.8,
+        "tipocambios_fecha_tipocambio": {
+          "_seconds": 1784181600,
+          "_nanoseconds": 0
+        },
+        "tipocambio_moneda_base_id": "DZcypXh2KQ4BtaietTgN",
+        "tipocambio_moneda_base_simbolo": "Q.",
+        "tipocambio_moneda_destino_id": "gdTGjaaUwZE9Bzr6LPzD",
+        "tipocambio_moneda_destino_simbolo": "$."
+      },
+      "rubros_detalle": [
+        {
+          "descripcion_costo": "",
+          "valor": 0,
+          "tasa_fee": 0
+        }
+      ],
+      "fecha_ultima_modificacion": {
+        "_seconds": 1796757109,
+        "_nanoseconds": 793000000
+      },
+      "rubros_historial": [
+        {
+          "fecha": {
+            "_seconds": 1796756704,
+            "_nanoseconds": 929000000
+          },
+          "costo_total_base_ant": 0,
+          "precio_venta_base_ant": 0,
+          "tasa_ganancia_global_ant": 0,
+          "costo_total_base": 0,
+          "precio_venta_base": 0,
+          "tasa_ganancia_global": 0
+        },
+        {
+          "costo_total_base_ant": 0,
+          "precio_venta_base_ant": 0,
+          "tasa_ganancia_global_ant": 0,
+          "costo_total_base": 8000,
+          "precio_venta_base": 9680,
+          "tasa_ganancia_global": 0,
+          "fecha": {
+            "_seconds": 1796757020,
+            "_nanoseconds": 400000000
+          }
+        },
+        {
+          "costo_total_base_ant": 8000,
+          "precio_venta_base_ant": 9680,
+          "tasa_ganancia_global_ant": 0,
+          "costo_total_base": 0,
+          "precio_venta_base": 8000,
+          "tasa_ganancia_global": 100,
+          "fecha": {
+            "_seconds": 1796757114,
+            "_nanoseconds": 28000000
           }
         }
       ]
@@ -23063,8 +24288,8 @@
         "_nanoseconds": 0
       },
       "fecha_ultima_actualizacion": {
-        "_seconds": 1795048102,
-        "_nanoseconds": 901000000
+        "_seconds": 1796668218,
+        "_nanoseconds": 25000000
       }
     },
     "FvE99qZDTsNktMUUJTsvCQ677Kk1": {
@@ -23090,8 +24315,8 @@
         "_nanoseconds": 0
       },
       "fecha_ultima_actualizacion": {
-        "_seconds": 1795451561,
-        "_nanoseconds": 507000000
+        "_seconds": 1796755497,
+        "_nanoseconds": 451000000
       }
     },
     "JaTGZdLPkqVbVFIs2wySGsnjwH52": {
@@ -23225,8 +24450,8 @@
         "_nanoseconds": 0
       },
       "fecha_ultima_actualizacion": {
-        "_seconds": 1791387432,
-        "_nanoseconds": 877000000
+        "_seconds": 1795561527,
+        "_nanoseconds": 908000000
       }
     },
     "xYHm6soUifTwmeNwDU65G6AAdwH2": {
@@ -23252,8 +24477,8 @@
         "_nanoseconds": 0
       },
       "fecha_ultima_actualizacion": {
-        "_seconds": 1795537033,
-        "_nanoseconds": 323000000
+        "_seconds": 1796745589,
+        "_nanoseconds": 545000000
       }
     }
   },
