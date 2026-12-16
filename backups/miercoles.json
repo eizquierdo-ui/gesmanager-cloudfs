@@ -513,6 +513,33 @@
         "_nanoseconds": 176000000
       }
     },
+    "91WhDo353Ak8ZziWdZ4u": {
+      "nombre_cliente": "Andres Castañeda",
+      "nombre_razonsocial": "",
+      "nit_cliente": "105926949",
+      "direccion_cliente": "Ciudad de Guatemala",
+      "email_cliente": "andresmd93@gmail.com",
+      "telefono_cliente": "+502 3034 8988",
+      "contacto": "Andres Castañeda",
+      "telefono_contacto": "+502 3034 8988",
+      "email_contacto": "andresmd93@gmail.com",
+      "estado": "activo",
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_estado": {
+        "_seconds": 1797262951,
+        "_nanoseconds": 525000000
+      },
+      "fecha_creacion": {
+        "_seconds": 1797262951,
+        "_nanoseconds": 525000000
+      },
+      "fecha_ultima_modificacion": {
+        "_seconds": 1797262951,
+        "_nanoseconds": 525000000
+      }
+    },
     "9NvGDSN3IhY7MAW7ftrj": {
       "nombre_cliente": "Milésimo",
       "nombre_razonsocial": "MILESIMO, SOCIEDAD ANONIMA",
@@ -2300,7 +2327,7 @@
     "F1bVL9YITjtNm3H4rKsS": {
       "correlativo_cotizaciones": {
         "anio": 2026,
-        "ultimo_numero": 147
+        "ultimo_numero": 148
       }
     }
   },
@@ -8167,6 +8194,99 @@
           "monto_isr_total": 1007.8
         }
       }
+    },
+    "cKrhh8FkCwPkE3kwh0tq": {
+      "empresa_id": "F1bVL9YITjtNm3H4rKsS",
+      "cliente_id": "91WhDo353Ak8ZziWdZ4u",
+      "usuario_id": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_emision": {
+        "_seconds": 1797263019,
+        "_nanoseconds": 301000000
+      },
+      "dias_vigencia": 8,
+      "estado": "borrador",
+      "fecha_estado": {
+        "_seconds": 1797265655,
+        "_nanoseconds": 755000000
+      },
+      "cliente_snapshot": {
+        "nombre_cliente": "Andres Castañeda",
+        "direccion_cliente": "Ciudad de Guatemala",
+        "nit_cliente": "105926949",
+        "email_cliente": "andresmd93@gmail.com",
+        "telefono_cliente": "+502 3034 8988",
+        "contacto_principal": {
+          "nombre": "Andres Castañeda",
+          "telefono": "+502 3034 8988"
+        }
+      },
+      "financiero_snapshot": {
+        "tipocambio_id": "Qz6LK7kDkoEdOHiw6D1p",
+        "moneda_base_id": "DZcypXh2KQ4BtaietTgN",
+        "simbolo_moneda_base": "Q.",
+        "moneda_destino_id": "gdTGjaaUwZE9Bzr6LPzD",
+        "simbolo_moneda_destino": "$.",
+        "tasa_compra": 7.8,
+        "tasa_venta": 7.8,
+        "fecha_tipocambio": {
+          "_seconds": 1793858400,
+          "_nanoseconds": 0
+        },
+        "incluye_iva": true
+      },
+      "totales": {
+        "total_costo_base": 3800,
+        "total_cotizacion_base": 4598,
+        "total_cotizacion_final": 2600,
+        "total_descuento_aplicado": 1998,
+        "total_tasa_feeglobal_aplicada": -46.1538,
+        "tasa_iva_aplicada": 0.12,
+        "monto_iva_total": 277.33,
+        "sub_total_sin_iva": 2311.11,
+        "sub_total_base_tp": 2311.11,
+        "tasa_tp_aplicada": 0.005,
+        "monto_tp_total": 11.56,
+        "isr_calculado": {
+          "monto_tramo_1": 115.56,
+          "monto_tramo_2": 0,
+          "monto_isr_total": 115.56
+        }
+      },
+      "forma_pago": "Cheques a nombre de VOICE, S.A.\nDeposito a Cta. Monetaria en Q. No. 7500030916 del Banco BI a nombre de VOICE, S.A.\n50% de anticipo al dar por aceptada esta cotización y 50% al finalizar.",
+      "terminos_y_condiciones": "Los precios ya incluyen el IVA.\nIncluye Timbre de Prensa.\nLa presente cotización tiene una vigencia de 8 días.\nCualquier servicio solicitado que no esté descrito en la cotización se cobrará extra.\nTipo de cambio es de $ 1.00 por Q. 7.8000",
+      "items": [
+        {
+          "categoria_id": "t5rx01uaj1jfbOFZnZdT",
+          "servicio_id": "BqC84iFOOPEEgOsc0z3F",
+          "cantidad": 1,
+          "nombre_servicio": "Presencia digital - 2 redes sociales ",
+          "detalle_queincluyeservicio": "INCLUYE ● Adaptación de estrategia 2027 (en-feb) ● Paquete de contenido según estrategia (3 imágenes / 1 videos tipo reel) ● 1 hora de video/fotografías bimensualmente ● Matriz de contenido y copies ● Manejo y publicación en cuentas ● Reporte de resultados mensuales",
+          "itp_servicio": true,
+          "costo_total_linea": 3800,
+          "precio_venta_base_linea": 4598,
+          "precio_venta_final_linea": 2600,
+          "tasa_descuento_aplicada": 43.4537,
+          "iva_tasa_linea": 0.12,
+          "tp_tasa_linea": 0.005,
+          "total_descuento_aplicado_linea": 1998.0011,
+          "total_linea": 2600,
+          "sub_total_sin_iva_linea": 2311.11,
+          "iva_total_linea": 277.33,
+          "sub_total_base_tp_linea": 2311.11,
+          "tp_total_linea": 11.56
+        }
+      ],
+      "fecha_ultima_modificacion": {
+        "_seconds": 1797265655,
+        "_nanoseconds": 755000000
+      },
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "numero_cotizacion": "2026-00148",
+      "fecha_creacion": {
+        "_seconds": 1797265656,
+        "_nanoseconds": 582000000
+      },
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2"
     },
     "d2FQyE2BuszpI4TmicOY": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
@@ -24875,8 +24995,8 @@
         "_nanoseconds": 0
       },
       "fecha_ultima_actualizacion": {
-        "_seconds": 1796766571,
-        "_nanoseconds": 492000000
+        "_seconds": 1797261387,
+        "_nanoseconds": 915000000
       }
     }
   },
