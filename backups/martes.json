@@ -10737,10 +10737,6 @@
       },
       "dias_vigencia": 8,
       "estado": "borrador",
-      "fecha_estado": {
-        "_seconds": 1794593105,
-        "_nanoseconds": 914000000
-      },
       "cliente_snapshot": {
         "nombre_cliente": "EPACSA",
         "direccion_cliente": "Ciudad de Guatemala",
@@ -10766,59 +10762,103 @@
         },
         "incluye_iva": true
       },
-      "totales": {
-        "total_costo_base": 5785.12,
-        "total_cotizacion_base": 7000,
-        "total_cotizacion_final": 1100,
-        "total_descuento_aplicado": 5900,
-        "total_tasa_feeglobal_aplicada": -425.92,
-        "tasa_iva_aplicada": 0.12,
-        "monto_iva_total": 117.33,
-        "sub_total_sin_iva": 977.78,
-        "sub_total_base_tp": 977.78,
-        "tasa_tp_aplicada": 0.005,
-        "monto_tp_total": 4.89,
-        "isr_calculado": {
-          "monto_tramo_1": 48.89,
-          "monto_tramo_2": 0,
-          "monto_isr_total": 48.89
-        }
-      },
       "forma_pago": "Cheques a nombre de VOICE, S.A.\nDeposito a Cta. Monetaria en Q. No. 7500030916 del Banco BI a nombre de VOICE, S.A.\n50% de anticipo al dar por aceptada esta cotización y 50% al finalizar.",
       "terminos_y_condiciones": "Los precios ya incluyen el IVA.\nIncluye Timbre de Prensa.\nLa presente cotización tiene una vigencia de 8 días.\nCualquier servicio solicitado que no esté descrito en la cotización se cobrará extra.\nTipo de cambio es de $ 1.00 por Q. 7.8000",
-      "items": [
-        {
-          "categoria_id": "t5rx01uaj1jfbOFZnZdT",
-          "servicio_id": "8uYVXitBImlbyGgao5MA",
-          "cantidad": 1,
-          "nombre_servicio": "Paquete de contenido",
-          "detalle_queincluyeservicio": "INCLUYE. • Sesión de fotografías y edición de fotografías comparativas •⁠  ⁠⁠Diseño de 2 vallas ",
-          "itp_servicio": true,
-          "costo_total_linea": 5785.12,
-          "precio_venta_base_linea": 7000,
-          "precio_venta_final_linea": 1100,
-          "tasa_descuento_aplicada": 84.2857,
-          "iva_tasa_linea": 0.12,
-          "tp_tasa_linea": 0.005,
-          "total_descuento_aplicado_linea": 5899.999,
-          "total_linea": 1100,
-          "sub_total_sin_iva_linea": 977.78,
-          "iva_total_linea": 117.33,
-          "sub_total_base_tp_linea": 977.78,
-          "tp_total_linea": 4.89
-        }
-      ],
-      "fecha_ultima_modificacion": {
-        "_seconds": 1794593105,
-        "_nanoseconds": 914000000
-      },
       "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
       "numero_cotizacion": "2026-00133",
       "fecha_creacion": {
         "_seconds": 1794593106,
         "_nanoseconds": 639000000
       },
-      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2"
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "totales": {
+        "total_costo_base": 12885.119999999999,
+        "total_cotizacion_base": 16532.11,
+        "total_cotizacion_final": 13928.14,
+        "total_descuento_aplicado": 2603.97,
+        "total_tasa_feeglobal_aplicada": 7.4886,
+        "tasa_iva_aplicada": 0.12,
+        "monto_iva_total": 1485.67,
+        "sub_total_sin_iva": 12380.57,
+        "sub_total_base_tp": 12380.57,
+        "tasa_tp_aplicada": 0.005,
+        "monto_tp_total": 61.9,
+        "isr_calculado": {
+          "monto_tramo_1": 619.03,
+          "monto_tramo_2": 0,
+          "monto_isr_total": 619.03
+        }
+      },
+      "fecha_estado": {
+        "_seconds": 1797633818,
+        "_nanoseconds": 550000000
+      },
+      "fecha_ultima_modificacion": {
+        "_seconds": 1797633818,
+        "_nanoseconds": 550000000
+      },
+      "items": [
+        {
+          "servicio_id": "8uYVXitBImlbyGgao5MA",
+          "detalle_queincluyeservicio": "INCLUYE. • Sesión de fotografías y edición de fotografías comparativas •⁠  ⁠⁠Diseño de 2 vallas ",
+          "nombre_servicio": "Paquete de contenido",
+          "tp_tasa_linea": 0.005,
+          "iva_tasa_linea": 0.12,
+          "precio_venta_base_linea": 7000,
+          "categoria_id": "t5rx01uaj1jfbOFZnZdT",
+          "total_descuento_aplicado_linea": 5899.999,
+          "itp_servicio": true,
+          "sub_total_base_tp_linea": 977.78,
+          "total_linea": 1100,
+          "sub_total_sin_iva_linea": 977.78,
+          "costo_total_linea": 5785.12,
+          "iva_total_linea": 117.33,
+          "tasa_descuento_aplicada": 84.2857,
+          "cantidad": 1,
+          "tp_total_linea": 4.89,
+          "precio_venta_final_linea": 1100
+        },
+        {
+          "tp_tasa_linea": 0.005,
+          "detalle_queincluyeservicio": "INCLUYE: ● Gestión y coordinación de espacio en medio Tier 1 (Prensa Libre y República) ● Cobertura por los medios ●  Seguimiento posterior a la publicación ● Entrega de evidencia de publicación ",
+          "cantidad": 1,
+          "costo_total_linea": 7000,
+          "sub_total_base_tp_linea": 8888.89,
+          "iva_total_linea": 1066.67,
+          "precio_venta_final_linea": 10000,
+          "itp_servicio": true,
+          "precio_venta_base_linea": 9411.11,
+          "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
+          "tp_total_linea": 44.44,
+          "servicio_id": "oAn97i28sqhW9vrak4Aw",
+          "sub_total_sin_iva_linea": 8888.89,
+          "iva_tasa_linea": 0.12,
+          "total_descuento_aplicado_linea": -588.8908,
+          "nombre_servicio": "Marketing de contenido",
+          "total_linea": 10000,
+          "tasa_descuento_aplicada": -6.2574
+        },
+        {
+          "sub_total_base_tp_linea": 2513.9,
+          "servicio_id": "is9oKPFCIqN9oPVHBh0D",
+          "costo_total_linea": 100,
+          "precio_venta_base_linea": 121,
+          "tp_total_linea": 12.57,
+          "iva_total_linea": 301.67,
+          "cantidad": 1,
+          "detalle_queincluyeservicio": "Pauta en IG. Tiktok y LinkedIn correspondientes a Carrusel de Innovación. Spot 1 de Juan Mike y Spot 2 de Juan Mike. (Corresponde a pauta en informe final)",
+          "precio_venta_final_linea": 2828.14,
+          "itp_servicio": true,
+          "nombre_servicio": "Pauta",
+          "categoria_id": "t5rx01uaj1jfbOFZnZdT",
+          "total_linea": 2828.14,
+          "tasa_descuento_aplicada": -2237.3058,
+          "tp_tasa_linea": 0.005,
+          "total_descuento_aplicado_linea": -2707.14,
+          "iva_tasa_linea": 0.12,
+          "sub_total_sin_iva_linea": 2513.9
+        }
+      ]
     },
     "nxq6iFnhSwBAx6GnfFKo": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
@@ -24995,8 +25035,8 @@
         "_nanoseconds": 0
       },
       "fecha_ultima_actualizacion": {
-        "_seconds": 1797261387,
-        "_nanoseconds": 915000000
+        "_seconds": 1797629042,
+        "_nanoseconds": 6000000
       }
     }
   },
