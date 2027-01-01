@@ -3564,11 +3564,6 @@
         "_nanoseconds": 475000000
       },
       "dias_vigencia": 8,
-      "estado": "borrador",
-      "fecha_estado": {
-        "_seconds": 1793637726,
-        "_nanoseconds": 744000000
-      },
       "cliente_snapshot": {
         "nombre_cliente": "P&P",
         "direccion_cliente": "Ciudad",
@@ -3656,17 +3651,26 @@
           "tp_total_linea": 0
         }
       ],
-      "fecha_ultima_modificacion": {
-        "_seconds": 1793637726,
-        "_nanoseconds": 744000000
-      },
-      "usuario_ultima_modificacion": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
       "numero_cotizacion": "2026-00128",
       "fecha_creacion": {
         "_seconds": 1793637727,
         "_nanoseconds": 284000000
       },
-      "usuario_creo": "FvE99qZDTsNktMUUJTsvCQ677Kk1"
+      "usuario_creo": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
+      "fecha_aceptacion": {
+        "_seconds": 1798578839,
+        "_nanoseconds": 419000000
+      },
+      "estado": "aceptada",
+      "fecha_estado": {
+        "_seconds": 1798578839,
+        "_nanoseconds": 419000000
+      },
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_ultima_modificacion": {
+        "_seconds": 1798578840,
+        "_nanoseconds": 455000000
+      }
     },
     "9OOTyGWGxPPb3WqEEJSM": {
       "usuario_creo": "WPSAkMSrdoV0zPpe0CCyGcxoG8e2",
@@ -3980,11 +3984,6 @@
         "_nanoseconds": 965000000
       },
       "dias_vigencia": 8,
-      "estado": "borrador",
-      "fecha_estado": {
-        "_seconds": 1789405180,
-        "_nanoseconds": 952000000
-      },
       "cliente_snapshot": {
         "nombre_cliente": "Miguel Jordan",
         "direccion_cliente": "Izabal",
@@ -4072,17 +4071,26 @@
           "tp_total_linea": 20
         }
       ],
-      "fecha_ultima_modificacion": {
-        "_seconds": 1789405180,
-        "_nanoseconds": 952000000
-      },
-      "usuario_ultima_modificacion": "VjB1noMEfdN5cNNzkfcIL0lnZkn2",
       "numero_cotizacion": "2026-00099",
       "fecha_creacion": {
         "_seconds": 1789405181,
         "_nanoseconds": 694000000
       },
-      "usuario_creo": "VjB1noMEfdN5cNNzkfcIL0lnZkn2"
+      "usuario_creo": "VjB1noMEfdN5cNNzkfcIL0lnZkn2",
+      "estado": "rechazada",
+      "fecha_estado": {
+        "_seconds": 1798578704,
+        "_nanoseconds": 452000000
+      },
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_ultima_modificacion": {
+        "_seconds": 1798578705,
+        "_nanoseconds": 426000000
+      },
+      "fecha_rechazo": {
+        "_seconds": 1798578704,
+        "_nanoseconds": 452000000
+      }
     },
     "Ct1htB2VarJTcVQauF0q": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
@@ -6799,7 +6807,6 @@
       "cliente_id": "JBejuwJz8aZ1V4h2jYxV",
       "usuario_id": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
       "dias_vigencia": 8,
-      "estado": "borrador",
       "cliente_snapshot": {
         "nombre_cliente": "Arca",
         "direccion_cliente": "Ciudad Guatemala",
@@ -6827,7 +6834,6 @@
       },
       "forma_pago": "Cheques a nombre de VOICE, S.A.\nDeposito a Cta. Monetaria en Q. No. 7500030916 del Banco BI a nombre de VOICE, S.A.\n50% de anticipo al dar por aceptada esta cotización y 50% al finalizar.",
       "terminos_y_condiciones": "Los precios ya incluyen el IVA.\nIncluye Timbre de Prensa.\nLa presente cotización tiene una vigencia de 8 días.\nCualquier servicio solicitado que no esté descrito en la cotización se cobrará extra.\nTipo de cambio es de $ 1.00 por Q. 7.8000",
-      "usuario_ultima_modificacion": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
       "numero_cotizacion": "2026-00125",
       "fecha_creacion": {
         "_seconds": 1792709159,
@@ -6874,17 +6880,23 @@
           "monto_isr_total": 766.67
         }
       },
-      "fecha_estado": {
-        "_seconds": 1793735694,
-        "_nanoseconds": 794000000
-      },
       "fecha_emision": {
         "_seconds": 1793745933,
         "_nanoseconds": 244000000
       },
+      "estado": "rechazada",
+      "fecha_estado": {
+        "_seconds": 1798578825,
+        "_nanoseconds": 390000000
+      },
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
       "fecha_ultima_modificacion": {
-        "_seconds": 1793735694,
-        "_nanoseconds": 794000000
+        "_seconds": 1798578826,
+        "_nanoseconds": 242000000
+      },
+      "fecha_rechazo": {
+        "_seconds": 1798578825,
+        "_nanoseconds": 390000000
       }
     },
     "TwvATJCm1WZiHqXfyabj": {
@@ -7639,7 +7651,6 @@
         "_nanoseconds": 174000000
       },
       "dias_vigencia": 8,
-      "estado": "borrador",
       "cliente_snapshot": {
         "nombre_cliente": "Punto Naranja",
         "direccion_cliente": "17 AVENIDA 26-75, TERCER NIVEL LOCAL 49,LAS CHARCAS ANILLO PERIFERICO ZONA 11, CENTRO COMERCIAL NOVICENTRO,",
@@ -7685,21 +7696,12 @@
       },
       "forma_pago": "Cheques a nombre de VOICE, S.A.\nDeposito a Cta. Monetaria en Q. No. 7500030916 del Banco BI a nombre de VOICE, S.A.\n50% de anticipo al dar por aceptada esta cotización y 50% al finalizar.",
       "terminos_y_condiciones": "Los precios ya incluyen el IVA.\nIncluye Timbre de Prensa.\nLa presente cotización tiene una vigencia de 8 días.\nCualquier servicio solicitado que no esté descrito en la cotización se cobrará extra.\nTipo de cambio es de $ 1.00 por Q. 7.8000",
-      "usuario_ultima_modificacion": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
       "numero_cotizacion": "2026-00126",
       "fecha_creacion": {
         "_seconds": 1793375444,
         "_nanoseconds": 766000000
       },
       "usuario_creo": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
-      "fecha_estado": {
-        "_seconds": 1793376413,
-        "_nanoseconds": 336000000
-      },
-      "fecha_ultima_modificacion": {
-        "_seconds": 1793376413,
-        "_nanoseconds": 336000000
-      },
       "items": [
         {
           "costo_total_linea": 7500,
@@ -7741,7 +7743,21 @@
           "categoria_id": "1nTQpUg8r8OYtpmNwjlV",
           "itp_servicio": true
         }
-      ]
+      ],
+      "estado": "rechazada",
+      "fecha_estado": {
+        "_seconds": 1798578822,
+        "_nanoseconds": 491000000
+      },
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_ultima_modificacion": {
+        "_seconds": 1798578823,
+        "_nanoseconds": 226000000
+      },
+      "fecha_rechazo": {
+        "_seconds": 1798578822,
+        "_nanoseconds": 491000000
+      }
     },
     "YXCRsifW7zNccloWpF6o": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
@@ -8204,11 +8220,6 @@
         "_nanoseconds": 301000000
       },
       "dias_vigencia": 8,
-      "estado": "borrador",
-      "fecha_estado": {
-        "_seconds": 1797265655,
-        "_nanoseconds": 755000000
-      },
       "cliente_snapshot": {
         "nombre_cliente": "Andres Castañeda",
         "direccion_cliente": "Ciudad de Guatemala",
@@ -8276,17 +8287,26 @@
           "tp_total_linea": 11.56
         }
       ],
-      "fecha_ultima_modificacion": {
-        "_seconds": 1797265655,
-        "_nanoseconds": 755000000
-      },
       "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
       "numero_cotizacion": "2026-00148",
       "fecha_creacion": {
         "_seconds": 1797265656,
         "_nanoseconds": 582000000
       },
-      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2"
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "fecha_aceptacion": {
+        "_seconds": 1798578921,
+        "_nanoseconds": 264000000
+      },
+      "estado": "aceptada",
+      "fecha_estado": {
+        "_seconds": 1798578921,
+        "_nanoseconds": 264000000
+      },
+      "fecha_ultima_modificacion": {
+        "_seconds": 1798578922,
+        "_nanoseconds": 267000000
+      }
     },
     "d2FQyE2BuszpI4TmicOY": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
@@ -9225,7 +9245,6 @@
         "_nanoseconds": 56000000
       },
       "dias_vigencia": 8,
-      "estado": "borrador",
       "cliente_snapshot": {
         "nombre_cliente": "Animal Defenders International",
         "direccion_cliente": "Bogota",
@@ -9260,14 +9279,6 @@
         "_nanoseconds": 725000000
       },
       "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2",
-      "fecha_estado": {
-        "_seconds": 1796770452,
-        "_nanoseconds": 623000000
-      },
-      "fecha_ultima_modificacion": {
-        "_seconds": 1796770452,
-        "_nanoseconds": 623000000
-      },
       "items": [
         {
           "tasa_descuento_aplicada": -19.0083,
@@ -9347,6 +9358,19 @@
           "monto_tramo_2": 0,
           "monto_isr_total": 1400
         }
+      },
+      "fecha_aceptacion": {
+        "_seconds": 1798578867,
+        "_nanoseconds": 324000000
+      },
+      "estado": "aceptada",
+      "fecha_estado": {
+        "_seconds": 1798578867,
+        "_nanoseconds": 324000000
+      },
+      "fecha_ultima_modificacion": {
+        "_seconds": 1798578868,
+        "_nanoseconds": 334000000
       }
     },
     "gw32NDjrKjOexneZVQ7X": {
@@ -10335,7 +10359,6 @@
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
       "cliente_id": "GBn3jlKGs7iVc3cBTRtH",
       "dias_vigencia": 8,
-      "estado": "borrador",
       "cliente_snapshot": {
         "nombre_cliente": "Rush Creative",
         "direccion_cliente": "Guatemala",
@@ -10370,7 +10393,6 @@
       },
       "usuario_creo": "VjB1noMEfdN5cNNzkfcIL0lnZkn2",
       "usuario_id": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
-      "usuario_ultima_modificacion": "FvE99qZDTsNktMUUJTsvCQ677Kk1",
       "items": [
         {
           "precio_venta_final_linea": 7000,
@@ -10411,17 +10433,23 @@
           "monto_isr_total": 311.11
         }
       },
-      "fecha_estado": {
-        "_seconds": 1795801297,
-        "_nanoseconds": 802000000
-      },
       "fecha_emision": {
         "_seconds": 1795797635,
         "_nanoseconds": 965000000
       },
+      "fecha_aceptacion": {
+        "_seconds": 1798645716,
+        "_nanoseconds": 243000000
+      },
+      "estado": "aceptada",
+      "fecha_estado": {
+        "_seconds": 1798645716,
+        "_nanoseconds": 243000000
+      },
+      "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
       "fecha_ultima_modificacion": {
-        "_seconds": 1795801297,
-        "_nanoseconds": 802000000
+        "_seconds": 1798645717,
+        "_nanoseconds": 300000000
       }
     },
     "mu6irIKwsLRF4KNiPhnE": {
@@ -12411,7 +12439,6 @@
         "_nanoseconds": 800000000
       },
       "dias_vigencia": 8,
-      "estado": "borrador",
       "cliente_snapshot": {
         "nombre_cliente": "Kristian López",
         "direccion_cliente": "Ciudad de Guatemala",
@@ -12446,14 +12473,6 @@
         "_nanoseconds": 683000000
       },
       "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2",
-      "fecha_estado": {
-        "_seconds": 1792631122,
-        "_nanoseconds": 592000000
-      },
-      "fecha_ultima_modificacion": {
-        "_seconds": 1792631122,
-        "_nanoseconds": 592000000
-      },
       "items": [
         {
           "servicio_id": "Drw6LfItSk8qiD95LF6H",
@@ -12513,6 +12532,19 @@
           "monto_tramo_2": 549.68,
           "monto_isr_total": 2049.68
         }
+      },
+      "estado": "rechazada",
+      "fecha_estado": {
+        "_seconds": 1798579080,
+        "_nanoseconds": 115000000
+      },
+      "fecha_ultima_modificacion": {
+        "_seconds": 1798579081,
+        "_nanoseconds": 75000000
+      },
+      "fecha_rechazo": {
+        "_seconds": 1798579080,
+        "_nanoseconds": 115000000
       }
     },
     "ut7sZP52tWPyBtlYLyZR": {
@@ -13238,11 +13270,6 @@
         "_nanoseconds": 465000000
       },
       "dias_vigencia": 8,
-      "estado": "borrador",
-      "fecha_estado": {
-        "_seconds": 1791813828,
-        "_nanoseconds": 948000000
-      },
       "cliente_snapshot": {
         "nombre_cliente": "Fundación Carlos F. Novella",
         "direccion_cliente": "Ciudad de Guatemala",
@@ -13310,17 +13337,26 @@
           "tp_total_linea": 0
         }
       ],
-      "fecha_ultima_modificacion": {
-        "_seconds": 1791813828,
-        "_nanoseconds": 948000000
-      },
       "usuario_ultima_modificacion": "xYHm6soUifTwmeNwDU65G6AAdwH2",
       "numero_cotizacion": "2026-00121",
       "fecha_creacion": {
         "_seconds": 1791813829,
         "_nanoseconds": 926000000
       },
-      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2"
+      "usuario_creo": "xYHm6soUifTwmeNwDU65G6AAdwH2",
+      "estado": "rechazada",
+      "fecha_estado": {
+        "_seconds": 1798578746,
+        "_nanoseconds": 475000000
+      },
+      "fecha_ultima_modificacion": {
+        "_seconds": 1798578747,
+        "_nanoseconds": 409000000
+      },
+      "fecha_rechazo": {
+        "_seconds": 1798578746,
+        "_nanoseconds": 475000000
+      }
     },
     "xE0JKBsxShUE5aBFvU0x": {
       "empresa_id": "F1bVL9YITjtNm3H4rKsS",
@@ -24846,8 +24882,8 @@
         "_nanoseconds": 0
       },
       "fecha_ultima_actualizacion": {
-        "_seconds": 1796854640,
-        "_nanoseconds": 414000000
+        "_seconds": 1798585108,
+        "_nanoseconds": 810000000
       }
     },
     "FvE99qZDTsNktMUUJTsvCQ677Kk1": {
@@ -25008,8 +25044,8 @@
         "_nanoseconds": 0
       },
       "fecha_ultima_actualizacion": {
-        "_seconds": 1795561527,
-        "_nanoseconds": 908000000
+        "_seconds": 1798585133,
+        "_nanoseconds": 338000000
       }
     },
     "xYHm6soUifTwmeNwDU65G6AAdwH2": {
@@ -25035,8 +25071,8 @@
         "_nanoseconds": 0
       },
       "fecha_ultima_actualizacion": {
-        "_seconds": 1798042023,
-        "_nanoseconds": 828000000
+        "_seconds": 1798578690,
+        "_nanoseconds": 620000000
       }
     }
   },
